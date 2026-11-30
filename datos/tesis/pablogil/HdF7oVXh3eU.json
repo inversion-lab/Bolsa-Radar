@@ -1,0 +1,42 @@
+{
+ "resumen": "Video educativo de Pablo Gil sobre cómo evaluar si se invierte bien: medir la rentabilidad frente a una referencia adecuada (con dividendos, en la misma moneda, en las mismas fechas y descontando costes), tener en cuenta las aportaciones de dinero y cuándo se hicieron, y valorar el riesgo asumido para obtener el resultado. Explica que la gestión activa, en conjunto, obtiene la rentabilidad del mercado antes de gastos, por lo que los costes la dejan en desventaja; un punto porcentual más de comisión puede costar unos 60.000 € en 20 años. Recuerda que una pérdida exige una subida mayor para recuperarse y advierte contra el sesgo de supervivencia, el sobreajuste de estrategias con datos del pasado y el cambio de estrategia solo por los resultados del último año. Cita datos de S&P: al cierre de 2025, alrededor del 82 % de los fondos activos europeos en euros quedó por debajo del S&P Europe 350 en el año y el 97 % en 10 años. Propone escribir en una hoja para qué se invierte, a qué plazo, con qué referencia se compara, cuánto se está dispuesto a perder y qué haría revisar la estrategia. Concluye que importa más acercarse a los objetivos propios que batir al mercado. No contiene predicciones de mercado ni recomendaciones sobre activos concretos. No dice que el video esté patrocinado; al final avisa de que no da recomendaciones en grupos de Telegram o WhatsApp y de que los que usan su nombre son un fraude.",
+ "temas": [
+  "medición de rentabilidad",
+  "elección del índice de referencia",
+  "costes y comisiones de fondos",
+  "riesgo y caídas",
+  "gestión activa frente a indexada",
+  "sesgo de supervivencia",
+  "sobreajuste de estrategias (backtesting)",
+  "sesgos emocionales del inversor",
+  "fiscalidad de traspasos en España"
+ ],
+ "tesis": [
+  {
+   "tipo": "diagnostico",
+   "activo": "fondos activos de bolsa europea frente al S&P Europe 350",
+   "simbolo": "",
+   "direccion": "",
+   "horizonte": "",
+   "nivel": null,
+   "magnitud_pct": null,
+   "fecha_desde": "",
+   "fecha_limite": "",
+   "condicion": "",
+   "activa_desde_ya": true,
+   "cita": "S&P hizo esa comparación al cierre de 2025. Tomó los fondos activos de bolsa europea denominados en euros y los comparó con el S&P Europe 350, [...] En aquel año, alrededor del 82% de esos fondos quedaron por debajo. Al ampliar el plazo a 10 años, el dato fue del 97% por debajo.",
+   "minuto": "15:15",
+   "conviccion": "alta"
+  }
+ ],
+ "video_id": "HdF7oVXh3eU",
+ "origen": "claude-code automático (claude-opus-5-5, plan Pro)",
+ "fecha_extraccion": "2026-11-30",
+ "comprobacion_citas": {
+  "tesis": 1,
+  "fragmentos_no_literales": []
+ },
+ "titulo": "¿Cómo saber si INVIERTES BIEN? Rentabilidad, riesgo y costes",
+ "canal": "Pablo Gil Trader",
+ "fecha": "2026-11-29"
+}
