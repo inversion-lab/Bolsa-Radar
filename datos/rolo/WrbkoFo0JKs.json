@@ -1,0 +1,57 @@
+{
+ "resumen": "Esta transmisión se abrió por error antes del directo programado, y el profesor la cerró a los pocos minutos para pasar al live oficial. No hubo operativa en vivo, ni análisis, ni lectura del chat. Solo mostró las posiciones que tenía abiertas: un corto en el oro y un corto en el BTC, este último abierto desde la noche anterior. No dio entradas, stops ni objetivos. El sesgo de las dos posiciones era vendedor. El resultado de ambas no se conoce porque siguieron abiertas al cerrar la transmisión.",
+ "sesion": "otra",
+ "contexto": "No dijo nada sobre el mercado. Solo comentó que tenía cortos abiertos en el oro y en el BTC antes de empezar la operativa programada.",
+ "operaciones": [
+  {
+   "activo": "Oro",
+   "simbolo": "XAUUSD",
+   "direccion": "venta",
+   "estado": "abierta",
+   "entrada": null,
+   "stop": null,
+   "take_profit": null,
+   "temporalidad": null,
+   "tipo": "desconocido",
+   "quien": "profesor",
+   "minuto": "[10:42]",
+   "cita": "Solamente tenemos un corto en el oro, este cortito aquí en el oro, eh, este corto en el oro",
+   "notas": "Lo mostró en pantalla sin decir entrada, stop ni TP. Seguía abierto al cerrar la transmisión.",
+   "hora_bogota": "08:25"
+  },
+  {
+   "activo": "Bitcoin",
+   "simbolo": "BTCUSD",
+   "direccion": "venta",
+   "estado": "abierta",
+   "entrada": null,
+   "stop": null,
+   "take_profit": null,
+   "temporalidad": null,
+   "tipo": "desconocido",
+   "quien": "profesor",
+   "minuto": "[10:57]",
+   "cita": "y tenemos un corto en el BTC. Este, bueno, este era desde anoche, ¿no? El que les mostré desde anoche.",
+   "notas": "Abierto desde la noche anterior. No dijo precios. Seguía abierto al cerrar la transmisión.",
+   "hora_bogota": "08:25"
+  }
+ ],
+ "niveles": [],
+ "oportunidades": [],
+ "lecciones": [],
+ "avisos": [
+  "Esta transmisión se abrió por error y no es el directo programado; la operativa de ese día está en otro live.",
+  "La transcripción salta de [01:09] a [08:17] y casi no tiene contenido de trading."
+ ],
+ "video_id": "WrbkoFo0JKs",
+ "titulo": "Transmisión en vivo de El Trader Rolo",
+ "url": "https://www.youtube.com/watch?v=WrbkoFo0JKs",
+ "inicio": "2026-11-30T08:14:57-05:00",
+ "duracion_seg": 678,
+ "origen": "claude-code automático (claude-opus-5-5, plan Pro)",
+ "fecha_extraccion": "2026-11-30",
+ "comprobacion_citas": {
+  "citas": 2,
+  "fragmentos_no_literales": []
+ }
+}
