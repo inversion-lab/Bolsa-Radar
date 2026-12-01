@@ -1,0 +1,456 @@
+{
+ "resumen": "Directo de la sesión de Asia, con Paula (Pau) de invitada y Alejo de asistente. El profesor llegó con un corto en el oro abierto desde la mañana y contó que en Nueva York se cumplieron los objetivos del oro y del petróleo. Su sesgo fue vendedor en el oro: dijo que no había patrones de agotamiento y que seguiría vendiendo mientras no apareciera uno. También pidió no entrar en mitad del movimiento y esperar el retroceso a la zona de dolor (cerca de los 25, es decir, unos 3.625) para tener una relación 1:3. El precio llegó a esa zona y volvió a vender; cerró con ganancia en el objetivo de los 99 (unos 3.599). En el Bitcoin vio una acumulación en zona de compras, pero la consideró conflictiva. Al final dijo que hubo una compra que también dejó ganancia. Gran parte del directo fueron preguntas: el Bitcoin a largo plazo (Paula), la composición del DXY, la piramidación, el horario del Nasdaq y la plataforma ETR. Al cierre lo resumió así: dos operaciones, corto en el oro y largo en el Bitcoin, «las dos operacionitas se nos dieron».",
+ "sesion": "Asia",
+ "contexto": "Según el profesor, la estructura del oro sigue bajista: rompió el 50% y busca el 78-80%, con zonas de posicionamiento de órdenes («zonas de dolor») más abajo. El Bitcoin está en compresión y acumulación en zona relativa de compras, cerca de 57.000-58.000, después de un rumor (luego desmentido) sobre la seguridad criptográfica. Paula dice que los índices tienen un cambio estructural en 1 hora y que el oro y el Bitcoin no responden a las aperturas con gap al alza. Esta semana hay datos de empleo (JOLTS y NFP el viernes). En Asia el DXY y el Nasdaq se mueven poco.",
+ "operaciones": [
+  {
+   "activo": "Oro",
+   "simbolo": "XAUUSD",
+   "direccion": "venta",
+   "estado": "abierta",
+   "entrada": null,
+   "stop": null,
+   "take_profit": 3570,
+   "temporalidad": null,
+   "tipo": "intradía",
+   "quien": "profesor",
+   "minuto": "[5:34]",
+   "cita": "Todavía yo todavía no he cerrado la de esta mañana del oro. La espero por los 3570 más o menos.",
+   "notas": "Corto abierto en la sesión de Nueva York de la mañana. No dijo la entrada ni el stop. En [1:19:11] dice «ya le sacamos [...] a un profit y el otro ya va a mitad de camino», así que es probable que este siguiera abierto al final. En [41:23] lo muestra protegido por el ETR después del 1:2.",
+   "hora_bogota": "19:54",
+   "zonas": {
+    "take_profit": {
+     "color": null
+    }
+   }
+  },
+  {
+   "activo": "Oro",
+   "simbolo": "XAUUSD",
+   "direccion": "venta",
+   "estado": "cerrada con ganancia",
+   "entrada": null,
+   "stop": null,
+   "take_profit": 3599,
+   "temporalidad": "5m",
+   "tipo": "scalp",
+   "quien": "profesor",
+   "minuto": "[51:50]",
+   "cita": "Ya salimos. Salimos de los 99, que fue el objetivo que le dimos.",
+   "notas": "Reentrada en la zona de dolor que señaló en [11:52] («sobre estos 25», unos 3.625), con el stop por encima de esa zona, sin precio. No dijo el precio exacto de entrada. En [30:09]: «Vamos montados en zona de dolor». Dijo «los 99» con el oro cerca de 3.600, por eso se completó como 3.599.",
+   "hora_bogota": "20:40",
+   "zonas": {
+    "take_profit": {
+     "color": null
+    }
+   }
+  },
+  {
+   "activo": "Bitcoin",
+   "simbolo": "BTCUSD",
+   "direccion": "compra",
+   "estado": "cerrada con ganancia",
+   "entrada": null,
+   "stop": null,
+   "take_profit": null,
+   "temporalidad": null,
+   "tipo": "scalp",
+   "quien": "profesor",
+   "minuto": "[1:32:28]",
+   "cita": "Bueno, no, ahí le sacamos también un billetico al BTC.",
+   "notas": "No dio precios. Al cierre [1:49:21]: «solamente dos operaciones, corto en el oro, largo en el Bitcoin, las dos operacionitas se nos dieron». El estado de cierre se deduce de esas frases.",
+   "hora_bogota": "21:21"
+  },
+  {
+   "activo": "Petróleo WTI",
+   "simbolo": "XTIUSD",
+   "direccion": "compra",
+   "estado": "cerrada con ganancia",
+   "entrada": null,
+   "stop": null,
+   "take_profit": 82.5,
+   "temporalidad": null,
+   "tipo": "intradía",
+   "quien": "profesor",
+   "minuto": "[9:13]",
+   "cita": "Algunos cerraron target en los 82, otros cerramos en los 825.",
+   "notas": "Operación de la mañana en Nueva York. No dice si fue compra o venta: «compra» es una suposición y no está confirmada. Dijo «los 825», que se interpretó como 82,5. Otros cerraron en 82.",
+   "hora_bogota": "19:58"
+  },
+  {
+   "activo": "Oro",
+   "simbolo": "XAUUSD",
+   "direccion": "venta",
+   "estado": "cerrada con pérdida",
+   "entrada": null,
+   "stop": null,
+   "take_profit": null,
+   "temporalidad": null,
+   "tipo": "intradía",
+   "quien": "alumno",
+   "minuto": "[5:48]",
+   "cita": "yo en la en la del oro esta mañana me sacó es como en los 3600 algo. Bueno, me me tocó casi el stop y se devolvió.",
+   "notas": "Venta de la mañana de un alumno. Dice que lo sacó cerca de 3.600, pero no queda claro si fue el stop.",
+   "hora_bogota": "19:54"
+  },
+  {
+   "activo": "Bitcoin",
+   "simbolo": "BTCUSD",
+   "direccion": "compra",
+   "estado": "desconocido",
+   "entrada": null,
+   "stop": null,
+   "take_profit": null,
+   "temporalidad": null,
+   "tipo": "scalp",
+   "quien": "alumno",
+   "minuto": "[1:31:33]",
+   "cita": "Sí, yo lo tomé, profe. [...] Cuando yo le pregunté a la profe del Bitcoin y ahí me metí, profe.",
+   "notas": "Compra de un alumno en el Bitcoin. Otro alumno dice que tuvo una pérdida flotante («me alcanzó a llevar a un DRD»).",
+   "hora_bogota": "21:20"
+  }
+ ],
+ "niveles": [
+  {
+   "activo": "Oro",
+   "simbolo": "XAUUSD",
+   "nivel": 3625,
+   "nivel_hasta": null,
+   "tipo": "zona de trabajo",
+   "temporalidad": "5m",
+   "minuto": "[11:52]",
+   "cita": "Sí, para mí una venta más segurísima en el oro estaría casi que sobre estos 25, ¿no? En zona de dolor.",
+   "notas": "Dijo «estos 25». En ese momento el alumno hablaba de 3.624, por eso se completó como 3.625. Es la zona de reentrada en venta, con el stop por encima.",
+   "hora_bogota": "20:00",
+   "zonas": {
+    "nivel": {
+     "color": null
+    }
+   }
+  },
+  {
+   "activo": "Oro",
+   "simbolo": "XAUUSD",
+   "nivel": 3570,
+   "nivel_hasta": null,
+   "tipo": "objetivo",
+   "temporalidad": null,
+   "minuto": "[5:34]",
+   "cita": "La espero por los 3570 más o menos.",
+   "notas": "Objetivo del corto de la mañana.",
+   "hora_bogota": "19:54",
+   "zonas": {
+    "nivel": {
+     "color": null
+    }
+   }
+  },
+  {
+   "activo": "Oro",
+   "simbolo": "XAUUSD",
+   "nivel": 3599,
+   "nivel_hasta": null,
+   "tipo": "objetivo",
+   "temporalidad": null,
+   "minuto": "[51:50]",
+   "cita": "Salimos de los 99, que fue el objetivo que le dimos.",
+   "notas": "Dijo «los 99», que se completó como 3.599.",
+   "hora_bogota": "20:40",
+   "zonas": {
+    "nivel": {
+     "color": null
+    }
+   }
+  },
+  {
+   "activo": "Oro",
+   "simbolo": "XAUUSD",
+   "nivel": 3586,
+   "nivel_hasta": null,
+   "tipo": "ineficiencia",
+   "temporalidad": null,
+   "minuto": "[51:28]",
+   "cita": "si alcanzar ineficiencia de los 3586 hoy. Sí, creo que esperemos que sí. Ojalá lleven a cobrar esa ineficiencia",
+   "notas": "El nivel lo propuso un alumno y el profesor estuvo de acuerdo.",
+   "hora_bogota": "20:40",
+   "zonas": {
+    "nivel": {
+     "color": null
+    }
+   }
+  },
+  {
+   "activo": "Bitcoin",
+   "simbolo": "BTCUSD",
+   "nivel": 57000,
+   "nivel_hasta": null,
+   "tipo": "soporte",
+   "temporalidad": "4h",
+   "minuto": "[10:54]",
+   "cita": "están empezando a comprar BTC, no lo quieren dejar caer de 57,000.",
+   "notas": "Mínimo ya establecido, con agotamiento del movimiento bajista.",
+   "hora_bogota": "19:59",
+   "zonas": {
+    "nivel": {
+     "color": null
+    }
+   }
+  },
+  {
+   "activo": "Bitcoin",
+   "simbolo": "BTCUSD",
+   "nivel": 62800,
+   "nivel_hasta": null,
+   "tipo": "objetivo",
+   "temporalidad": "4h",
+   "minuto": "[10:23]",
+   "cita": "lo que para nosotros sería coherente buscar un take profit casi que sobre los $62,800.",
+   "notas": "Objetivo teórico de una compra con un stop de cerca del 3,32%. Le parece una operación conflictiva.",
+   "hora_bogota": "19:59",
+   "zonas": {
+    "nivel": {
+     "color": null
+    }
+   }
+  },
+  {
+   "activo": "Bitcoin",
+   "simbolo": "BTCUSD",
+   "nivel": 63000,
+   "nivel_hasta": null,
+   "tipo": "liquidez",
+   "temporalidad": null,
+   "minuto": "[11:09]",
+   "cita": "Profe, en los 63 hay más de 50 millones esperándolo.",
+   "notas": "El dato lo dio un alumno.",
+   "hora_bogota": "20:00",
+   "zonas": {
+    "nivel": {
+     "color": null
+    }
+   }
+  },
+  {
+   "activo": "Bitcoin",
+   "simbolo": "BTCUSD",
+   "nivel": 58000,
+   "nivel_hasta": null,
+   "tipo": "zona de trabajo",
+   "temporalidad": "semanal",
+   "minuto": "[28:29]",
+   "cita": "más o menos una zona como 58,000, todo esto estaría bien estructurado, me gusta.",
+   "notas": "Lo dijo Paula: primera entrada de una posición larga a meses, con el stop debajo del mínimo estructural.",
+   "hora_bogota": "20:17",
+   "zonas": {
+    "nivel": {
+     "color": null
+    }
+   }
+  },
+  {
+   "activo": "Bitcoin",
+   "simbolo": "BTCUSD",
+   "nivel": 50000,
+   "nivel_hasta": 51000,
+   "tipo": "zona de trabajo",
+   "temporalidad": "mensual",
+   "minuto": "[28:59]",
+   "cita": "Me volvería a posicionar nuevamente en esta zona alrededor de los entre 51,000 y 50,000.",
+   "notas": "Lo dijo Paula: segunda entrada. Por debajo de 50.000 hay un nivel emocional y ya no se vuelve a entrar.",
+   "hora_bogota": "20:17",
+   "zonas": {
+    "nivel": {
+     "color": null
+    },
+    "nivel_hasta": {
+     "color": null
+    }
+   }
+  },
+  {
+   "activo": "Bitcoin",
+   "simbolo": "BTCUSD",
+   "nivel": 24000,
+   "nivel_hasta": null,
+   "tipo": "otro",
+   "temporalidad": "semanal",
+   "minuto": "[21:19]",
+   "cita": "Estábamos hablando de una caída de hasta los $24,000.",
+   "notas": "Lo dijo Paula: proyección si se repitiera el ciclo de 2018 (caída de cerca del 81%). Lo ve poco probable.",
+   "hora_bogota": "20:10",
+   "zonas": {
+    "nivel": {
+     "color": null
+    }
+   }
+  },
+  {
+   "activo": "Dólar/peso colombiano",
+   "simbolo": "USDCOP",
+   "nivel": 3200,
+   "nivel_hasta": 3300,
+   "tipo": "objetivo",
+   "temporalidad": null,
+   "minuto": "[59:43]",
+   "cita": "creería que puede ir a cerrar por ahí alrededor de 3300 3200 por ahí.",
+   "notas": "Lo dijo Paula: proyección de cierre del año. Antes había dicho que el rango proyectado tenía el alto en 3.660 y que el precio llegó a 3.700.",
+   "hora_bogota": "20:48"
+  }
+ ],
+ "oportunidades": [
+  {
+   "activo": "Oro",
+   "simbolo": "XAUUSD",
+   "direccion": "venta",
+   "condicion": "Esperar el retroceso a la zona de dolor y vender con el stop por encima de la zona de liquidez. No entrar en mitad del movimiento, porque así no se llega a 1:3.",
+   "entrada": 3625,
+   "stop": null,
+   "objetivo": null,
+   "temporalidad": "5m",
+   "minuto": "[11:52]",
+   "cita": "para un reingreso esta para mí sería una zona más segura y con un stoplos superior a a estos puntas creería yo que sería más coherente buscarlo.",
+   "hora_bogota": "20:00",
+   "zonas": {
+    "entrada": {
+     "color": null
+    }
+   }
+  },
+  {
+   "activo": "Oro",
+   "simbolo": "XAUUSD",
+   "direccion": "no operar",
+   "condicion": "No comprar: la estructura en 4 horas sigue bajista y el precio no está en zona de posicionamiento. Mantener las ventas mientras no aparezca un patrón de agotamiento.",
+   "entrada": null,
+   "stop": null,
+   "objetivo": null,
+   "temporalidad": "4h",
+   "minuto": "[7:52]",
+   "cita": "Para mí meter compras ahí sería un poquitico extraordinario, ¿no?",
+   "hora_bogota": "19:56"
+  },
+  {
+   "activo": "Oro",
+   "simbolo": "XAUUSD",
+   "direccion": "venta",
+   "condicion": "Reentrada en el retroceso a la EMA 20, porque la intención bajista sigue.",
+   "entrada": null,
+   "stop": null,
+   "objetivo": null,
+   "temporalidad": null,
+   "minuto": "[52:45]",
+   "cita": "Exactamente. Una reentrada se pudiese hacer. Sí, claro. Un pullback. La intención bajista continúa, ¿no?",
+   "hora_bogota": "20:41"
+  },
+  {
+   "activo": "Bitcoin",
+   "simbolo": "BTCUSD",
+   "direccion": "compra",
+   "condicion": "Esperar a que el precio llegue a «los 5858» para comprar, con cuidado porque el movimiento puede ser conflictivo. La cifra es ambigua (58.580 o 58.058) y por eso queda en null.",
+   "entrada": null,
+   "stop": null,
+   "objetivo": null,
+   "temporalidad": "5m",
+   "minuto": "[11:09]",
+   "cita": "Yo les esperaría que que me llegue por los 5858 como para una compra o para un largo.",
+   "hora_bogota": "20:00"
+  },
+  {
+   "activo": "Bitcoin",
+   "simbolo": "BTCUSD",
+   "direccion": "compra",
+   "condicion": "Lo dijo Paula: posición larga a meses en tres partes. Primera cerca de 58.000 con el stop debajo del mínimo estructural; segunda entre 51.000 y 50.000 con stop corto. No volver a entrar por debajo de 50.000.",
+   "entrada": 58000,
+   "stop": null,
+   "objetivo": null,
+   "temporalidad": "semanal",
+   "minuto": "[28:29]",
+   "cita": "yo pondría un stop debajo del mínimo estructural y ahí tendría mi primera posición.",
+   "hora_bogota": "20:17",
+   "zonas": {
+    "entrada": {
+     "color": null
+    }
+   }
+  },
+  {
+   "activo": "Nasdaq 100",
+   "simbolo": "USTEC",
+   "direccion": "no operar",
+   "condicion": "No operar el Nasdaq de noche o en la sesión de Asia: tiene poca volatilidad y el ETR no lo admite.",
+   "entrada": null,
+   "stop": null,
+   "objetivo": null,
+   "temporalidad": null,
+   "minuto": "[1:43:04]",
+   "cita": "Sí, pero no se debería porque no hay volatilidad.",
+   "hora_bogota": "21:31"
+  },
+  {
+   "activo": "Dólar/peso colombiano",
+   "simbolo": "USDCOP",
+   "direccion": "esperar",
+   "condicion": "Lo dijo Paula: esperar unos días antes de comprar dólares, porque espera que el precio baje.",
+   "entrada": null,
+   "stop": null,
+   "objetivo": null,
+   "temporalidad": null,
+   "minuto": "[1:00:13]",
+   "cita": "pero si comprar yo esperaría unos días.",
+   "hora_bogota": "20:49"
+  }
+ ],
+ "lecciones": [
+  {
+   "texto": "Entrar solo en la zona de dolor o de posicionamiento: si se entra en mitad del movimiento, el stop queda lejos y no se llega a 1:3.",
+   "minuto": "[6:33]"
+  },
+  {
+   "texto": "Mantener las ventas mientras no haya un patrón de agotamiento claro y no se pierda la EMA 50.",
+   "minuto": "[4:43]"
+  },
+  {
+   "texto": "Las pequeñas consolidaciones antes de una ruptura son trampas que castigan al impaciente; hay que esperar la toma de liquidez.",
+   "minuto": "[41:07]"
+  },
+  {
+   "texto": "Usar la EMA exponencial y no la media móvil suavizada (SMMA) ni la simple, para que los niveles coincidan.",
+   "minuto": "[14:19]"
+  },
+  {
+   "texto": "Paula: no casarse con ningún activo; incluso a largo plazo, en el Bitcoin se pone stop en el mínimo estructural cercano o se usa el ATR.",
+   "minuto": "[32:02]"
+  },
+  {
+   "texto": "Paula: piramidar solo con tamaño decreciente, como máximo dos o tres posiciones y con stops alineados a la estructura; con tamaño constante se sobreexpone el riesgo.",
+   "minuto": "[1:19:37]"
+  },
+  {
+   "texto": "El éxito de un operador está en la gestión de riesgo; no abrir operaciones sin un plan ni mover el stop o el take profit a mano.",
+   "minuto": "[1:26:35]"
+  },
+  {
+   "texto": "Esto no es un servicio de señales: cada uno tiene que aprender a estructurar sus propias operaciones.",
+   "minuto": "[1:47:15]"
+  }
+ ],
+ "avisos": [
+  "El ETR no permite operar el Nasdaq porque no tiene acceso por API; esas operaciones no cuentan para el torneo.",
+  "Torneo del ETR: mínimo dos operaciones diarias, y 20 operaciones para aparecer en las estadísticas. Esa noche cerraba a las 12.",
+  "Gestión automática del ETR: pérdida máxima del 1,72% de la cuenta. Con el 3,5% de ganancia sube el stop al 1,8%; con el 4% cierra la mitad y luego cierra por tramos del 20%. Se puede cerrar a mano.",
+  "En las cuentas cent, el ETR muestra «USD» en minúscula.",
+  "El profesor advierte de cuentas falsas que se hacen pasar por él en TikTok: él nunca envía mensajes ni sigue a nadie.",
+  "En Asia el DXY y el Nasdaq se mueven poco; el profesor opera sobre todo la sesión de Nueva York."
+ ],
+ "video_id": "YE4jCcPo6OA",
+ "titulo": "Confirmación Técnica: Cómo Evitar Entradas Basadas en Suposiciones",
+ "url": "https://www.youtube.com/watch?v=YE4jCcPo6OA",
+ "inicio": "2026-11-30T19:48:53-05:00",
+ "duracion_seg": 6670,
+ "origen": "claude-code automático (claude-opus-5-5, plan Pro)",
+ "fecha_extraccion": "2026-12-01",
+ "comprobacion_citas": {
+  "citas": 24,
+  "fragmentos_no_literales": []
+ }
+}

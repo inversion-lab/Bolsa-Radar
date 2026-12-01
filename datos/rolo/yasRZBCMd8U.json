@@ -1,0 +1,546 @@
+{
+ "resumen": "Sesión de apertura de Nueva York del lunes 30 de noviembre, después de una semana de ausencia del profesor. Operó con sesgo bajista general (\"el sentimiento de la comunidad sigue siendo bajista\") en oro, Bitcoin, Nasdaq, petróleo y eurodólar, apoyado en un índice del dólar con momentum alcista y bonos al alza. Llegó con un corto en el oro abierto desde la noche anterior para cobrar la ineficiencia que dejó el gap de apertura, y un corto en Bitcoin desde la zona de 60.000 asegurado 1:2, que la plataforma cerró por protección con ganancia. Reconoció que calculó mal el take profit del oro: el 50 % de la ineficiencia se cobró antes de lo planeado. Volvió a entrar en corto en el oro en la zona de dolor (3652). En el Nasdaq aplicó su estrategia de rango premercado con mapa de calor mixto: corto tras la aceleración al alza y objetivo en la zona inferior del rango. Esa operación \"no fue mayor cosa\" y dice que también allí el TP estuvo mal calculado. Abrió por error dos ventas en el eurodólar y las cerró en take profit. Al final seguía abierta la venta en el petróleo. Plantea la tesis de que el oro entra en lateralización o acumulación para diciembre, lo que obligaría a cambiar el estilo operativo.",
+ "sesion": "Nueva York",
+ "contexto": "El oro abrió el domingo con un gap fuerte que dejó una ineficiencia de corto plazo; el primer objetivo (50 % del gap) ya se había alcanzado antes de la apertura de NY. El índice del dólar rompía máximos con momentum alcista y los bonos a 2 y 10 años seguían subiendo (el de 10 años en 4,972), lo que sostenía los cortos en el oro. Bitcoin seguía en la parte baja del rango de febrero, presionado por el Nasdaq, y el Nasdaq tenía un mapa de calor mixto en torno a los 27.000. Dice que en diciembre baja la liquidez y que el oro ya dañó su estructura bajista de corto plazo, lo que apunta a una lateralización más que a una subida inmediata.",
+ "operaciones": [
+  {
+   "activo": "Oro",
+   "simbolo": "XAUUSD",
+   "direccion": "venta",
+   "estado": "cerrada con ganancia",
+   "entrada": null,
+   "stop": null,
+   "take_profit": null,
+   "temporalidad": null,
+   "tipo": "intradía",
+   "quien": "profesor",
+   "minuto": "[01:38]",
+   "cita": "Tenemos un corto en el en el en el oro y tenemos un corto en el en el Bitcoin.",
+   "notas": "Viene de la noche anterior. El objetivo era cobrar el 50 % de la ineficiencia del gap y luego cerca del 80 %. No dijo la entrada. Admite que el TP al 50 % 'estuvo mal calculado' y que 'lo alargamos mucho'. Al cierre dice 'le logramos sacar al mercado del oro'; el cierre exacto no se oye.",
+   "hora_bogota": "09:16"
+  },
+  {
+   "activo": "Oro",
+   "simbolo": "XAUUSD",
+   "direccion": "venta",
+   "estado": "cerrada",
+   "entrada": 3652,
+   "stop": null,
+   "take_profit": 3624,
+   "temporalidad": "5 minutos",
+   "tipo": "intradía",
+   "quien": "profesor",
+   "minuto": "[1:21:47]",
+   "cita": "Zona de dolor. Mírala. Zona de dolor. Pero nos llevó al inframundo un ratico. Pero zona de dolor. Mírala. Eh, 3652.",
+   "notas": "Reentrada en la zona de dolor (ruptura, retesteo en 5 min). La entrada en 3652 es la zona que nombra, no un precio exacto de ejecución. En [1:27:26] da 'Objetivo primario 3624'. Al final dice 'Tomé dos en el oro' y que solo sigue abierta la del petróleo, sin decir el resultado de esta.",
+   "hora_bogota": "10:37",
+   "zonas": {
+    "entrada": {
+     "color": null
+    },
+    "take_profit": {
+     "color": null
+    }
+   }
+  },
+  {
+   "activo": "Bitcoin",
+   "simbolo": "BTCUSD",
+   "direccion": "venta",
+   "estado": "cerrada con ganancia",
+   "entrada": 60000,
+   "stop": null,
+   "take_profit": null,
+   "temporalidad": null,
+   "tipo": "intradía",
+   "quien": "profesor",
+   "minuto": "[01:52]",
+   "cita": "Corto en el Bitcoin tomada sobre zona de los $60,000. Ya aseguramos uno a dos hace rato. Estamos extendiendo",
+   "notas": "Entrada en la 'zona de los 60.000' (aproximada). La plataforma la cerró por protección: 'ahí salimos con buena ganancia' [53:54], y el BTC siguió bajando.",
+   "hora_bogota": "09:17",
+   "zonas": {
+    "entrada": {
+     "color": null
+    }
+   }
+  },
+  {
+   "activo": "Bitcoin",
+   "simbolo": "BTCUSD",
+   "direccion": "compra",
+   "estado": "cerrada con pérdida",
+   "entrada": null,
+   "stop": null,
+   "take_profit": null,
+   "temporalidad": null,
+   "tipo": "scalp",
+   "quien": "profesor",
+   "minuto": "[1:11:42]",
+   "cita": "Ah, me invalidó una chiquitita que hice en el Bitcoin. Me la va a invalidar. Hice hice a ver si volviamos para arriba, pero no.",
+   "notas": "Operación pequeña buscando rebote; la confirma en [1:14:45] 'Me invalidó la del BTC'. No dio precios.",
+   "hora_bogota": "10:26"
+  },
+  {
+   "activo": "Bitcoin",
+   "simbolo": "BTCUSD",
+   "direccion": "compra",
+   "estado": "cerrada",
+   "entrada": null,
+   "stop": null,
+   "take_profit": null,
+   "temporalidad": null,
+   "tipo": "intradía",
+   "quien": "profesor",
+   "minuto": "[08:45]",
+   "cita": "Teníamos ayer una comprita en el en el Bitcoin que pues bueno, esa ya se cerró y abrimos la venta esta mañana.",
+   "notas": "Compra del día anterior, ya cerrada; no dice el resultado ni los precios.",
+   "hora_bogota": "09:23"
+  },
+  {
+   "activo": "Petróleo",
+   "simbolo": "XTIUSD",
+   "direccion": "venta",
+   "estado": "abierta",
+   "entrada": null,
+   "stop": null,
+   "take_profit": 82,
+   "temporalidad": null,
+   "tipo": "intradía",
+   "quien": "profesor",
+   "minuto": "[23:00]",
+   "cita": "Lo llevan el corto del petróleo lo tiene hasta los 80. 82. [...] Busquémosle, busquémosle mínimo sobre los 8200",
+   "notas": "Dijo 'mínimo sobre los 8200', que con el petróleo se lee 82,00. No dice si es WTI o Brent: XTIUSD es una suposición. Al cierre: 'tengo abierta hasta ahora la del petróleo'. Más tarde dijo que el profit 'tenía que estar sobre zona cercana a los 2'.",
+   "hora_bogota": "09:38"
+  },
+  {
+   "activo": "Eurodólar",
+   "simbolo": "EURUSD",
+   "direccion": "venta",
+   "estado": "cerrada con ganancia",
+   "entrada": null,
+   "stop": null,
+   "take_profit": null,
+   "temporalidad": null,
+   "tipo": "intradía",
+   "quien": "profesor",
+   "minuto": "[1:32:24]",
+   "cita": "Ay, yo abrí dos ventas en el eurodólar. Le di click dos veces.",
+   "notas": "Dos ventas abiertas por doble clic. En [1:43:06]: 'Se disparó el eurodólar y cerró un profite. Ah, cerramos en profit la del eurólar.' También había una venta en el eurodólar del día anterior [08:45]. No dio precios.",
+   "hora_bogota": "10:47"
+  },
+  {
+   "activo": "Nasdaq 100",
+   "simbolo": "USTEC",
+   "direccion": "venta",
+   "estado": "cerrada",
+   "entrada": null,
+   "stop": null,
+   "take_profit": null,
+   "temporalidad": "1 minuto",
+   "tipo": "scalp",
+   "quien": "profesor",
+   "minuto": "[27:31]",
+   "cita": "Eh, ahí va bien la el cortito que tomamos en el Nasdaq también va bien.",
+   "notas": "Estrategia de rango premercado con mapa de calor mixto: corto tras la aceleración superior, stop unos puntos por encima del máximo del premercado y objetivo en la zona inferior del rango. Dice 'se dio la del Nasdaq', pero al final: 'Esa sí no fue mayor cosa' y 'Creo que estuvo mal calculado el take profit'. No dio precios.",
+   "hora_bogota": "09:42"
+  }
+ ],
+ "niveles": [
+  {
+   "activo": "Oro",
+   "simbolo": "XAUUSD",
+   "nivel": 3578,
+   "nivel_hasta": 3606,
+   "tipo": "ineficiencia",
+   "temporalidad": null,
+   "minuto": "[54:29]",
+   "cita": "ya quedamos solamente con una ineficiencia puesta entre los 35 78 hacia la zona del momentum que está en los 3606. Es lo único que tenemos por pendiente de cobro",
+   "notas": "Ineficiencia que queda pendiente de cobro.",
+   "hora_bogota": "10:09",
+   "zonas": {
+    "nivel": {
+     "color": null
+    },
+    "nivel_hasta": {
+     "color": null
+    }
+   }
+  },
+  {
+   "activo": "Oro",
+   "simbolo": "XAUUSD",
+   "nivel": 3580,
+   "nivel_hasta": null,
+   "tipo": "objetivo",
+   "temporalidad": null,
+   "minuto": "[55:50]",
+   "cita": "Vale, entonces lo dejamos. Puede bajar hasta 3580. ¿Tú crees? Sí, creería yo que sí. Deberíamos verlo ahí.",
+   "notas": "Un alumno propone 3580 y el profesor lo respalda. Es la parte baja de una ineficiencia marcada antes.",
+   "hora_bogota": "10:11",
+   "zonas": {
+    "nivel": {
+     "color": null
+    }
+   }
+  },
+  {
+   "activo": "Oro",
+   "simbolo": "XAUUSD",
+   "nivel": 3570,
+   "nivel_hasta": null,
+   "tipo": "objetivo",
+   "temporalidad": null,
+   "minuto": "[27:42]",
+   "cita": "me gustaría que fuéramos a buscar por lo menos el 50%, 357 aproximadamente.",
+   "notas": "Dijo '357 aproximadamente' con el oro cerca de 3600; se lee 3570 (50 % de la ineficiencia). Luego admite que ese cálculo estuvo mal.",
+   "hora_bogota": "09:42",
+   "zonas": {
+    "nivel": {
+     "color": null
+    }
+   }
+  },
+  {
+   "activo": "Oro",
+   "simbolo": "XAUUSD",
+   "nivel": 3600,
+   "nivel_hasta": null,
+   "tipo": "soporte",
+   "temporalidad": null,
+   "minuto": "[27:42]",
+   "cita": "Sabemos que esa esta zona de los 3600 pues va a ser problemática tal cual como la acabamos de ver",
+   "notas": "Zona que frena la caída.",
+   "hora_bogota": "09:42",
+   "zonas": {
+    "nivel": {
+     "color": null
+    }
+   }
+  },
+  {
+   "activo": "Oro",
+   "simbolo": "XAUUSD",
+   "nivel": 3657,
+   "nivel_hasta": null,
+   "tipo": "zona de trabajo",
+   "temporalidad": null,
+   "minuto": "[41:32]",
+   "cita": "Ahí hay una Pain, muchachos. Ya casito la va a tocar como en los 3657.",
+   "notas": "Zona de dolor o de posicionamiento de órdenes; allí entraron ventas tras el PMI de Chicago.",
+   "hora_bogota": "09:56",
+   "zonas": {
+    "nivel": {
+     "color": null
+    }
+   }
+  },
+  {
+   "activo": "Oro",
+   "simbolo": "XAUUSD",
+   "nivel": 3652,
+   "nivel_hasta": null,
+   "tipo": "zona de trabajo",
+   "temporalidad": "5 minutos",
+   "minuto": "[1:21:47]",
+   "cita": "Eh, 3652. Pues zona de posicionamiento de órdenes, ¿no?",
+   "notas": "Zona de dolor usada para la reentrada en corto.",
+   "hora_bogota": "10:37",
+   "zonas": {
+    "nivel": {
+     "color": null
+    }
+   }
+  },
+  {
+   "activo": "Oro",
+   "simbolo": "XAUUSD",
+   "nivel": 3624,
+   "nivel_hasta": null,
+   "tipo": "objetivo",
+   "temporalidad": null,
+   "minuto": "[1:27:13]",
+   "cita": "Muy seguramente a cobrar ineficiencias. Obetivo primario 3624.",
+   "notas": "Objetivo primario del corto mientras siga la estructura bajista.",
+   "hora_bogota": "10:42",
+   "zonas": {
+    "nivel": {
+     "color": null
+    }
+   }
+  },
+  {
+   "activo": "Índice del dólar",
+   "simbolo": "DXY",
+   "nivel": 104.532,
+   "nivel_hasta": null,
+   "tipo": "resistencia",
+   "temporalidad": "4 horas",
+   "minuto": "[25:30]",
+   "cita": "Ahí falta todavía subir otro poco más a tocar esos máximos de los 104 532 aproximadamente. Lo podríamos esperar allí arriba para empezar a tomar otro posicionamiento.",
+   "notas": "Dijo 'los 104 532', que se lee 104,532. Máximos en 4 horas que podrían provocar un rechazo.",
+   "hora_bogota": "09:40",
+   "zonas": {
+    "nivel": {
+     "color": null
+    }
+   }
+  },
+  {
+   "activo": "Bitcoin",
+   "simbolo": "BTCUSD",
+   "nivel": 58700,
+   "nivel_hasta": null,
+   "tipo": "mínimo",
+   "temporalidad": null,
+   "minuto": "[10:20]",
+   "cita": "Bitcoin queriendo romper, pues no ha podido romper este este mínimo de los 58700",
+   "notas": "Su ruptura sería mala señal para el Nasdaq.",
+   "hora_bogota": "09:25",
+   "zonas": {
+    "nivel": {
+     "color": null
+    }
+   }
+  },
+  {
+   "activo": "Bitcoin",
+   "simbolo": "BTCUSD",
+   "nivel": 58000,
+   "nivel_hasta": 60000,
+   "tipo": "zona de trabajo",
+   "temporalidad": null,
+   "minuto": "[17:30]",
+   "cita": "Puntos de consolidación hacia los 60,000, entre los 60,000 y entre los 58,000. Paré de contar.",
+   "notas": "Rango en el que, según él, hay que operar el BTC por ahora.",
+   "hora_bogota": "09:32",
+   "zonas": {
+    "nivel": {
+     "color": null
+    },
+    "nivel_hasta": {
+     "color": null
+    }
+   }
+  },
+  {
+   "activo": "Nasdaq 100",
+   "simbolo": "USTEC",
+   "nivel": 27000,
+   "nivel_hasta": null,
+   "tipo": "zona de trabajo",
+   "temporalidad": null,
+   "minuto": "[30:13]",
+   "cita": "Los 27000 Alejos 27000 son fuertes ahí en ese Nasda. [...] Si rompe por arriba, recuperación. Si sigue confirmando por abajo va a llevar mucho más esto.",
+   "notas": "Zona 'de vital importancia'. La transcripción no deja ver el segundo extremo ('entre los 27 y los 27').",
+   "hora_bogota": "09:45",
+   "zonas": {
+    "nivel": {
+     "color": null
+    }
+   }
+  },
+  {
+   "activo": "Nasdaq 100",
+   "simbolo": "USTEC",
+   "nivel": 27143,
+   "nivel_hasta": null,
+   "tipo": "resistencia",
+   "temporalidad": null,
+   "minuto": "[21:53]",
+   "cita": "también sabemos que nos puede llevar hasta hasta 27 143. Así es, sabemos que nos puede llevar hasta allí, pues bajo ruptura invalidamos",
+   "notas": "Posible extensión al alza del rango premercado; si lo rompe, invalida el corto.",
+   "hora_bogota": "09:37",
+   "zonas": {
+    "nivel": {
+     "color": null
+    }
+   }
+  },
+  {
+   "activo": "Petróleo",
+   "simbolo": "XTIUSD",
+   "nivel": 82,
+   "nivel_hasta": null,
+   "tipo": "objetivo",
+   "temporalidad": null,
+   "minuto": "[23:00]",
+   "cita": "Busquémosle, busquémosle mínimo sobre los 8200",
+   "notas": "Dijo 'los 8200', que se lee 82,00. Objetivo del corto. No dice si es WTI o Brent.",
+   "hora_bogota": "09:38"
+  }
+ ],
+ "oportunidades": [
+  {
+   "activo": "Oro",
+   "simbolo": "XAUUSD",
+   "direccion": "venta",
+   "condicion": "Seguir en cortos mientras el índice del dólar mantenga el momentum alcista y no muestre patrón de agotamiento.",
+   "entrada": null,
+   "stop": null,
+   "objetivo": null,
+   "temporalidad": null,
+   "minuto": "[10:07]",
+   "cita": "mientras mientras no se pierda el momento malcista que tenemos en el en el índice del dólar, seguimos en cortos en el oro.",
+   "hora_bogota": "09:25"
+  },
+  {
+   "activo": "Oro",
+   "simbolo": "XAUUSD",
+   "direccion": "esperar",
+   "condicion": "Ver si se forma una lateralización o acumulación de diciembre. Si se confirma, operar extremos de rango, spikes o ruptura y retesteo, con confirmación; no asumir que sube hoy.",
+   "entrada": null,
+   "stop": null,
+   "objetivo": null,
+   "temporalidad": null,
+   "minuto": "[53:24]",
+   "cita": "pero no no podemos asumir que eso vaya a pasar hoy por este movimiento porque necesitamos principio de acumulación y vámonos a a ir sí a acompañar cobros, pero ya con confirmaciones, rupturas, retesteos",
+   "hora_bogota": "10:08"
+  },
+  {
+   "activo": "Oro",
+   "simbolo": "XAUUSD",
+   "direccion": "no operar",
+   "condicion": "Precio comprimido entre las medias móviles: en 5 min está validando estructura y en 1 min comprimido, sin ruta operativa clara.",
+   "entrada": null,
+   "stop": null,
+   "objetivo": null,
+   "temporalidad": "1-5 minutos",
+   "minuto": "[1:14:34]",
+   "cita": "estás ahí en todo el filo del cuchillo porque esto se está comprimiendo dentro de las dos medias móviles. No tienes ruta operativa clara.",
+   "hora_bogota": "10:29"
+  },
+  {
+   "activo": "Oro",
+   "simbolo": "XAUUSD",
+   "direccion": "no operar",
+   "condicion": "No comprar: la tendencia es bajista.",
+   "entrada": null,
+   "stop": null,
+   "objetivo": null,
+   "temporalidad": null,
+   "minuto": "[1:11:55]",
+   "cita": "Sí, no metan compras. Está el tendencia.",
+   "hora_bogota": "10:27"
+  },
+  {
+   "activo": "Nasdaq 100",
+   "simbolo": "USTEC",
+   "direccion": "venta",
+   "condicion": "Con mapa de calor mixto: marcar el rango premercado (al menos 45 min antes), esperar la aceleración de la apertura de NY y entrar en contra. Stop unos puntos sobre el máximo del premercado y objetivo en la zona inferior del rango.",
+   "entrada": null,
+   "stop": null,
+   "objetivo": null,
+   "temporalidad": "1 minuto",
+   "minuto": "[1:19:25]",
+   "cita": "Si es si es superior, siempre y cuando esté mixto el mapa de calor, ¿no? ¿Qué es lo que hacemos nosotros? Buscamos el posicionamiento contrario, ¿cierto?",
+   "hora_bogota": "10:34"
+  },
+  {
+   "activo": "Petróleo",
+   "simbolo": "XTIUSD",
+   "direccion": "venta",
+   "condicion": "Buscar ventas tras un patrón de agotamiento.",
+   "entrada": null,
+   "stop": null,
+   "objetivo": 82,
+   "temporalidad": null,
+   "minuto": "[06:48]",
+   "cita": "buscar eh ventas en el petróleo. También sería interesante empezar a a proyectar posibles venticas en el petróleo.",
+   "hora_bogota": "09:22"
+  },
+  {
+   "activo": "Eurodólar",
+   "simbolo": "EURUSD",
+   "direccion": "venta",
+   "condicion": "Solo ventas; no comprar mientras suba el índice del dólar.",
+   "entrada": null,
+   "stop": null,
+   "objetivo": null,
+   "temporalidad": null,
+   "minuto": "[07:52]",
+   "cita": "Ojo, el eurodólar no puede estar para compras. El eurodólar estás para ventas.",
+   "hora_bogota": "09:23"
+  },
+  {
+   "activo": "Bitcoin",
+   "simbolo": "BTCUSD",
+   "direccion": "esperar",
+   "condicion": "Operar solo la consolidación entre 58.000 y 60.000. Podría evaluar compras futuras si no rompe la zona de 58.000.",
+   "entrada": null,
+   "stop": null,
+   "objetivo": null,
+   "temporalidad": null,
+   "minuto": "[1:18:03]",
+   "cita": "podríamos posiblemente evaluarnos futuras compras si no rompe la zona de los 58, ¿no?",
+   "hora_bogota": "10:33"
+  },
+  {
+   "activo": "Índice del dólar",
+   "simbolo": "DXY",
+   "direccion": "esperar",
+   "condicion": "Esperar a que toque los máximos de 104,532 en 4 horas para tomar otra posición (posible rechazo).",
+   "entrada": null,
+   "stop": null,
+   "objetivo": null,
+   "temporalidad": "4 horas",
+   "minuto": "[25:30]",
+   "cita": "Lo podríamos esperar allí arriba para empezar a tomar otro posicionamiento.",
+   "hora_bogota": "09:40"
+  }
+ ],
+ "lecciones": [
+  {
+   "texto": "El éxito en el trading es la gestión de riesgo: cualquier estrategia funciona si el riesgo está controlado.",
+   "minuto": "[14:45]"
+  },
+  {
+   "texto": "Las ineficiencias son objetivos, no motivos de entrada; se decide por acción del precio porque una ineficiencia puede tardar un mes en cobrarse.",
+   "minuto": "[1:24:37]"
+  },
+  {
+   "texto": "El patrón de agotamiento se busca en los extremos del rango en 1 minuto; sin zona inferior de rango definida no se puede calcular.",
+   "minuto": "[18:18]"
+  },
+  {
+   "texto": "Usan EMA 20 como momentum (fuerza de corto plazo) y EMA 50 como filtro de estructura principal.",
+   "minuto": "[1:31:39]"
+  },
+  {
+   "texto": "El oro se rastrea con el índice del dólar (resumen de los bonos); el petróleo solo influye cuando está muy caro (por encima de unos 95).",
+   "minuto": "[1:06:10]"
+  },
+  {
+   "texto": "En el Nasdaq el stop va unos puntos por encima del máximo del rango premercado para no salir por un mal cálculo.",
+   "minuto": "[1:21:20]"
+  },
+  {
+   "texto": "Hay que esperar a que cierre la vela de la temporalidad que se usa antes de leer una señal (por ejemplo, la hora completa).",
+   "minuto": "[46:14]"
+  },
+  {
+   "texto": "Si el mercado pasa de fase bajista a lateralización, hay que reacomodar el estilo: rangos, retesteos y spikes en los extremos en lugar de pullbacks con agotamiento.",
+   "minuto": "[56:44]"
+  }
+ ],
+ "avisos": [
+  "En la plataforma Exness no se ve el gap ni la ineficiencia del oro; en MT5 sí. El profesor dice que no hay que leerlo como gap.",
+  "Quienes operan con MetaTrader no pueden participar en el torneo porque ETR no puede ver sus métricas.",
+  "El torneo exige operar todos los días de lunes a viernes (no cuenta sábado ni domingo). Hay alumnos que fueron excluidos aunque dicen haber operado.",
+  "El aviso de que ETR no deja tomar operaciones se debe a los límites de consultas de la API, no a la plataforma.",
+  "ETR protege las operaciones automáticamente (las cierra por protección) y esas operaciones cuentan para el torneo.",
+  "Hay cuentas falsas de 'Trader Rolo' en TikTok escribiendo a alumnos: el profesor dice que nunca escribe ni sigue a nadie.",
+  "Reconoció que el take profit del oro (50 % de la ineficiencia) y el del Nasdaq estuvieron mal calculados.",
+  "El riesgo de 0,5 % por operación de otras comunidades no les sirve porque ellos hacen pocas operaciones al día."
+ ],
+ "video_id": "yasRZBCMd8U",
+ "titulo": "Zonas de Decisión: Cómo Identificar Dónde Puede Reaccionar el Precio",
+ "url": "https://www.youtube.com/watch?v=yasRZBCMd8U",
+ "inicio": "2026-11-30T09:15:13-05:00",
+ "duracion_seg": 6308,
+ "origen": "claude-code automático (claude-opus-5-5, plan Pro)",
+ "fecha_extraccion": "2026-12-01",
+ "comprobacion_citas": {
+  "citas": 30,
+  "fragmentos_no_literales": []
+ }
+}
