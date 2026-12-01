@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-27T21:02:32Z",
+ "actualizado": "2026-12-01T01:47:16Z",
  "feeds": {
   "bloomberg/markets": {
    "ok": true,
@@ -19,7 +19,7 @@
   "bloomberg/technology": {
    "ok": true,
    "items": 20,
-   "nuevos": 19
+   "nuevos": 20
   },
   "bloomberg/industries": {
    "ok": true,
@@ -28,43 +28,43 @@
   },
   "bloomberg/opinion": {
    "ok": true,
-   "items": 10,
-   "nuevos": 9
+   "items": 17,
+   "nuevos": 17
   },
   "yahoo/oro": {
    "ok": true,
-   "items": 18,
-   "nuevos": 18
+   "items": 17,
+   "nuevos": 17
   },
   "yahoo/plata": {
    "ok": true,
    "items": 17,
-   "nuevos": 11
+   "nuevos": 15
   },
   "yahoo/sp500": {
    "ok": true,
-   "items": 15,
-   "nuevos": 15
+   "items": 16,
+   "nuevos": 16
   },
   "yahoo/nasdaq": {
    "ok": true,
-   "items": 18,
-   "nuevos": 9
+   "items": 17,
+   "nuevos": 11
   },
   "yahoo/bitcoin": {
    "ok": true,
    "items": 20,
-   "nuevos": 18
+   "nuevos": 17
   },
   "yahoo/dolar": {
    "ok": true,
-   "items": 15,
-   "nuevos": 8
+   "items": 16,
+   "nuevos": 13
   },
   "cnbc/economia": {
    "ok": true,
    "items": 30,
-   "nuevos": 1
+   "nuevos": 4
   },
   "cnbc/mercados": {
    "ok": true,
@@ -74,22 +74,22 @@
   "cnbc/top": {
    "ok": true,
    "items": 30,
-   "nuevos": 17
+   "nuevos": 27
   },
   "wsj/mercados": {
    "ok": true,
-   "items": 60,
-   "nuevos": 21
+   "items": 61,
+   "nuevos": 40
   },
   "marketwatch/top": {
    "ok": true,
    "items": 10,
-   "nuevos": 6
+   "nuevos": 8
   },
   "ft/mercados": {
    "ok": true,
    "items": 25,
-   "nuevos": 18
+   "nuevos": 25
   },
   "investing/noticias": {
    "ok": true,
@@ -114,32 +114,32 @@
   "google/reuters": {
    "ok": true,
    "items": 100,
-   "nuevos": 99
+   "nuevos": 100
   },
   "google/oro": {
    "ok": true,
    "items": 100,
-   "nuevos": 94
+   "nuevos": 93
   },
   "google/fed": {
    "ok": true,
-   "items": 34,
-   "nuevos": 29
+   "items": 57,
+   "nuevos": 56
   },
   "google/geopolitica": {
    "ok": true,
    "items": 100,
-   "nuevos": 90
+   "nuevos": 99
   },
   "google/investing": {
    "ok": true,
    "items": 100,
-   "nuevos": 97
+   "nuevos": 98
   },
   "google/fxstreet": {
    "ok": true,
    "items": 100,
-   "nuevos": 93
+   "nuevos": 92
   }
  }
 }
