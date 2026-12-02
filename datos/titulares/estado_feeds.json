@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T01:47:16Z",
+ "actualizado": "2026-12-02T10:41:28Z",
  "feeds": {
   "bloomberg/markets": {
    "ok": true,
@@ -33,58 +33,58 @@
   },
   "yahoo/oro": {
    "ok": true,
-   "items": 17,
-   "nuevos": 17
-  },
-  "yahoo/plata": {
-   "ok": true,
-   "items": 17,
-   "nuevos": 15
-  },
-  "yahoo/sp500": {
-   "ok": true,
    "items": 16,
    "nuevos": 16
   },
-  "yahoo/nasdaq": {
-   "ok": true,
-   "items": 17,
-   "nuevos": 11
-  },
-  "yahoo/bitcoin": {
+  "yahoo/plata": {
    "ok": true,
    "items": 20,
    "nuevos": 17
   },
+  "yahoo/sp500": {
+   "ok": true,
+   "items": 18,
+   "nuevos": 18
+  },
+  "yahoo/nasdaq": {
+   "ok": true,
+   "items": 19,
+   "nuevos": 14
+  },
+  "yahoo/bitcoin": {
+   "ok": true,
+   "items": 20,
+   "nuevos": 18
+  },
   "yahoo/dolar": {
    "ok": true,
-   "items": 16,
-   "nuevos": 13
+   "items": 8,
+   "nuevos": 6
   },
   "cnbc/economia": {
    "ok": true,
    "items": 30,
-   "nuevos": 4
+   "nuevos": 6
   },
   "cnbc/mercados": {
    "ok": true,
    "items": 30,
-   "nuevos": 1
+   "nuevos": 3
   },
   "cnbc/top": {
    "ok": true,
    "items": 30,
-   "nuevos": 27
+   "nuevos": 26
   },
   "wsj/mercados": {
    "ok": true,
    "items": 61,
-   "nuevos": 40
+   "nuevos": 33
   },
   "marketwatch/top": {
    "ok": true,
    "items": 10,
-   "nuevos": 8
+   "nuevos": 9
   },
   "ft/mercados": {
    "ok": true,
@@ -104,7 +104,7 @@
   "fed/comunicados": {
    "ok": true,
    "items": 20,
-   "nuevos": 0
+   "nuevos": 1
   },
   "fed/discursos": {
    "ok": true,
@@ -119,12 +119,12 @@
   "google/oro": {
    "ok": true,
    "items": 100,
-   "nuevos": 93
+   "nuevos": 96
   },
   "google/fed": {
    "ok": true,
-   "items": 57,
-   "nuevos": 56
+   "items": 100,
+   "nuevos": 97
   },
   "google/geopolitica": {
    "ok": true,
@@ -134,12 +134,12 @@
   "google/investing": {
    "ok": true,
    "items": 100,
-   "nuevos": 98
+   "nuevos": 95
   },
   "google/fxstreet": {
    "ok": true,
    "items": 100,
-   "nuevos": 92
+   "nuevos": 96
   }
  }
 }
