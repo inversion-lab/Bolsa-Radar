@@ -1,4 +1,4 @@
-# Estado: Bolsa-Radar (actualizado 2026-11-30)
+# Estado: Bolsa-Radar (actualizado 2026-12-02)
 
 ## En qué vamos
 - 2026-11-19 · Nuevo `local/subir_trading.bat`: al final de cava_diario, lectura_ia_pc, rolo_vivos y publicar_desde_pc sube a GitHub lo que estos scripts generan dentro del repo Trading (cerebro/4_bitacora_viva y fuentes/). Antes quedaba sin commit y la Agenda avisaba «Trading: cambios sin commit».
@@ -19,6 +19,7 @@
 - El repositorio es de la organización de Javier (`inversion-lab`) desde el 2026-10-29.
 
 ## Lo último que se hizo
+- 2026-12-02 · noticias 2026-12-02T10:41Z (según los commits; lo anotó la Agenda)
 - 2026-12-01 · noticias 2026-12-01T01:47Z (según los commits; lo anotó la Agenda)
 - 2026-11-27 · noticias 2026-11-27T21:02Z (según los commits; lo anotó la Agenda)
 - 2026-11-26 · noticias 2026-11-26T21:23Z (según los commits; lo anotó la Agenda)
