@@ -19,6 +19,7 @@
 - El repositorio es de la organización de Javier (`inversion-lab`) desde el 2026-10-29.
 
 ## Lo último que se hizo
+- 2026-12-03 · **PAUSADO por orden de Eduardo (que no consuma más).** Desactivadas en el servidor las 4 tareas de Windows («Bolsa-Radar en vivos del profesor», «lectura IA», «publicar desde PC», «videos de Cava») y comentados los horarios de `mercado.yml` y `noticias.yml` (`resumen.yml` ya estaba sin horario). Para reactivar: `Get-ScheduledTask -TaskName "Bolsa-Radar*" | Enable-ScheduledTask` y quitar los # del `schedule` de los dos workflows. Solo con su orden.
 - 2026-12-02 · noticias 2026-12-02T10:41Z (según los commits; lo anotó la Agenda)
 - 2026-12-01 · noticias 2026-12-01T01:47Z (según los commits; lo anotó la Agenda)
 - 2026-11-27 · noticias 2026-11-27T21:02Z (según los commits; lo anotó la Agenda)

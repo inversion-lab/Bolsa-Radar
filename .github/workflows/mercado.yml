@@ -1,10 +1,11 @@
 name: Mercado, calendario y tesis
 
 on:
-  schedule:
-    # Desde 2026-10-29: solo 7, 8 y 9 a. m. Colombia (UTC-5), lunes a viernes. Otros horarios: solo si el usuario lo pide.
-    - cron: "11 12 * * 1-5"     # 07:11: foto + calendario + cierre diario del día anterior (historia, bonos, valor, tesis)
-    - cron: "11 13,14 * * 1-5"  # 08:11 y 09:11: foto de mercado + calendario
+  # PAUSADO 2026-12-03 por orden de Eduardo (que no consuma más). Para reactivar, quitar el # de estas líneas.
+  # schedule:
+  #   # Desde 2026-10-29: solo 7, 8 y 9 a. m. Colombia (UTC-5), lunes a viernes. Otros horarios: solo si el usuario lo pide.
+  #   - cron: "11 12 * * 1-5"     # 07:11: foto + calendario + cierre diario del día anterior (historia, bonos, valor, tesis)
+  #   - cron: "11 13,14 * * 1-5"  # 08:11 y 09:11: foto de mercado + calendario
   workflow_dispatch:
     inputs:
       diario:

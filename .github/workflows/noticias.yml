@@ -1,8 +1,9 @@
 name: Noticias (7, 8 y 9 a. m. Colombia, L-V)
 
 on:
-  schedule:
-    - cron: "4 12-14 * * 1-5"   # 07:04, 08:04 y 09:04 Colombia (UTC-5), lunes a viernes. Otros horarios: solo si el usuario lo pide
+  # PAUSADO 2026-12-03 por orden de Eduardo (que no consuma más). Para reactivar, quitar el # de estas líneas.
+  # schedule:
+  #   - cron: "4 12-14 * * 1-5"   # 07:04, 08:04 y 09:04 Colombia (UTC-5), lunes a viernes. Otros horarios: solo si el usuario lo pide
   workflow_dispatch:
 
 concurrency:
