@@ -1,21 +1,20 @@
 {
  "lo_esencial": [
-  "El dólar sigue fuerte. DXY 104.71 (+2.91% en un mes), cerca de máximos de 21 meses según Yahoo Finance y FXStreet. Las apuestas de subida de tasas de la Fed mueven el mercado.",
-  "Ayer los datos de EE. UU. salieron mejor de lo previsto: JOLTS 7.74M (previsión 7.44M) e ISM manufacturero 55.4 (previsión 55.0). El bono a 10 años (Yahoo) está en 5.054%, +2.66% en el día.",
-  "USD/JPY en 161.33 es el único plan de probabilidad ALTA del tablero: ya cerró sobre el gatillo de 160.896. Riesgo: varios medios dicen que el yen está 'en niveles de intervención'.",
-  "El oro rebota a 3658 (+0.85% en el día), pero la tendencia diaria sigue bajista y el mes va en -7.84%. Los medios coinciden en que las apuestas de subidas de la Fed frenan la subida.",
-  "El petróleo sube por ataques a barcos en Ormuz: Brent 96.04 y WTI 87.52. WSJ e ING advierten que el exceso de oferta puede limitar la subida.",
-  "El Bitcoin perdió los 60.000 (59.894; -19% en un mes). Los titulares lo atribuyen al miedo a subidas de tasas.",
-  "Dato clave de la semana: nóminas (NFP) y salarios de EE. UU. el viernes 4-dic a las 13:30 UTC. Está fuera de las próximas 36 h, pero ya domina los titulares."
+  "El dólar manda. Varios medios atribuyen al dato fuerte de empleo de EE. UU. (JOLTS 7,74 M frente a 7,44 M previsto) que crezcan las apuestas a una subida de tasas de la Fed. El DXY está en 104,71, cerca de su máximo de 21 meses según Yahoo Finance.",
+  "USD/JPY (161,33) es el único activo con probabilidad ALTA en el paquete. Tiene las dos tendencias alcistas y ya está sobre el gatillo de 160,896. Riesgo: Yahoo Finance dice que el yen está «en niveles de intervención».",
+  "El oro se mantiene sobre 3.600 (3.658). La tendencia diaria es bajista y la de 4 h alcista. Sus dos planes tienen probabilidad baja: por ahora, esperar.",
+  "El petróleo sube por los ataques a barcos en Ormuz (Reuters, WSJ, Investing). Hay un freno de fondo: WSJ e ING esperan exceso de oferta. Brent 96,04, WTI 87,52.",
+  "El evento clave es el viernes 4 de diciembre a las 13:30 UTC: nóminas de EE. UU., desempleo y salarios, a la misma hora que el empleo de Canadá. Según el estudio F1, la noticia mueve en los primeros minutos pero no decide la tendencia del día.",
+  "Bolsa: Yahoo Finance informó de futuros a la baja por la noticia de la muerte de Buffett, el escrutinio a Nvidia y el gasto en IA. Aun así, el S&P 500 marca +0,81 % en el día y tiene las dos tendencias alcistas."
  ],
  "temas": [
   {
    "tema": "Fed y tasas",
    "modo": "cruce",
-   "que_paso": "Los datos fuertes de EE. UU. mantienen las apuestas de que la Fed suba tasas. El dólar está cerca de máximos de 21 meses y el euro en mínimos de 20 meses. Suben los rendimientos de los bonos de EE. UU. y de la eurozona. El yen está en niveles que los medios llaman 'de intervención', y el Banco de Japón recibe presión por la Fed y el dólar fuerte.",
-   "coinciden": "Yahoo Finance, FXStreet, WSJ y Reuters atribuyen el movimiento a las expectativas de subidas de la Fed tras los datos de empleo. Todos ven al dólar firme y a los activos sin rendimiento (oro, plata, Bitcoin) frenados por eso.",
-   "discrepan": "FXStreet (07:37) dice que el oro se sostiene porque el dólar 'retrocede'. Otros medios hablan de un dólar estable o firme. M&G (Bloomberg) ve rendimientos reales cerca de 5.5% como buen punto de entrada en bonos; esa cifra no es comparable con el 2.78% del bono real a 10 años de EE. UU. del paquete. FXStreet (MUFG) cree que el menor crecimiento de Australia puede frenar nuevas subidas del RBA: es una divergencia con la Fed.",
-   "efecto_posible": "Interpretación: favorece USD/JPY y USD/CHF al alza y presiona EUR/USD, GBP/USD, oro, plata y cripto. El riesgo para USD/JPY es una intervención de Japón.",
+   "que_paso": "El dato fuerte de empleo de EE. UU. reforzó las apuestas a que la Fed sube tasas. Por eso el dólar está cerca de su máximo de 21 meses, el euro en mínimos de 20 meses y el yen en niveles de intervención. También subieron los rendimientos de los bonos y el bitcoin cayó bajo 60.000 $. El oro se estabiliza sobre 3.600 $.",
+   "coinciden": "Todos los medios ven a la Fed restrictiva como motor del mercado: Yahoo Finance, FXStreet, Reuters, WSJ y Bloomberg. Todos coinciden en que las apuestas de subida frenan al oro y empujan al dólar. Reuters añade que la Fed y el dólar fuerte presionan al Banco de Japón.",
+   "discrepan": "FXStreet dice que el oro se sostiene porque el dólar retrocede. Yahoo Finance dice que el dólar sigue firme cerca del máximo. Otro matiz: M&G (Bloomberg) ve los rendimientos reales cerca del 5,5 % como buena entrada para carteras, no como amenaza.",
+   "efecto_posible": "Interpretación: favorece USD/JPY y USD/CHF al alza. Pesa sobre EUR/USD, el oro y el bitcoin. El dato de bonos del paquete muestra el 2 años +11 pb en la semana y la pendiente 10–2 en 0,19, en descenso.",
    "medios": [
     "Yahoo Finance",
     "FXStreet",
@@ -27,15 +26,15 @@
   {
    "tema": "Inflación",
    "modo": "resumen",
-   "que_paso": "Fuera de EE. UU. la inflación da señales mixtas. En Suiza bajó por primera vez en cuatro meses, y en la eurozona el último dato salió blando, lo que pesa sobre el euro (ING, FXStreet). Société Générale aun así espera que la inflación de la eurozona toque techo en 4.3% en enero. En Perú, India y Corea del Sur la inflación sigue alta o pegajosa: en India hay quien pide una subida de 50 pb. En EE. UU., un artículo de Yahoo habla de 'Trumpflation' como riesgo para una bolsa cara, y el petróleo sube por Ormuz.",
+   "que_paso": "Los titulares muestran inflación a dos velocidades. En Europa se modera: la de Suiza baja por primera vez en cuatro meses (Bloomberg) y la de la eurozona sale blanda (FXStreet, WSJ), aunque Société Générale ve un pico de 4,3 % en enero. En EE. UU., Yahoo Finance habla de una «Trumpflation» que evoluciona y es un riesgo para una bolsa cara. Fuera de esas zonas sigue la presión: Perú en máximo de tres años, Corea persistente e India con voces que piden subir 50 pb. El petróleo sube por Ormuz, lo que añade riesgo de precios.",
    "coinciden": "",
    "discrepan": "",
-   "efecto_posible": "Interpretación: la inflación más baja en Europa y Suiza frente a una Fed con sesgo de subida amplía la diferencia de tasas a favor del dólar. Eso pesa sobre EUR/USD y sostiene USD/CHF.",
+   "efecto_posible": "Interpretación: la inflación más blanda en Europa frente a una Fed dura amplía la diferencia de tasas. Eso pesa sobre EUR/USD (1,0873, ambas tendencias bajistas) y sostiene a USD/CHF (0,8488, ambas tendencias alcistas).",
    "medios": [
     "FXStreet",
-    "Bloomberg",
     "Yahoo Finance",
     "Investing.com",
+    "Bloomberg",
     "WSJ",
     "Reuters",
     "CNBC"
@@ -44,28 +43,28 @@
   {
    "tema": "Empleo",
    "modo": "cruce",
-   "que_paso": "Los datos de empleo de EE. UU. salieron más fuertes de lo esperado; en el paquete, JOLTS dio 7.74M frente a 7.44M previstos. El oro cayó hacia 3.600 y luego se estabilizó. El mercado espera hoy el ADP (FXStreet) y el viernes las nóminas. La libra está en 1.30 antes de las nóminas y de una decisión del Banco de Inglaterra.",
-   "coinciden": "Bloomberg, Yahoo, FXStreet, CNBC y Reuters coinciden: los datos de empleo fuertes sostienen al dólar y las apuestas de subidas, y presionan al oro.",
-   "discrepan": "Hay matices sobre el oro: CNBC (04:39) dice que baja porque el dólar se afirma. Reuters (03:14) y Traders Union (09:55) dicen que se recupera o se afirma pese al dato. Kitco (ayer) lo veía subir porque el dólar cedía.",
-   "efecto_posible": "Interpretación: hasta las nóminas del viernes, el mercado puede moverse con poca convicción. El estudio F1 dice que el empleo mueve el oro 'de libro' el 72% de las veces a 15 min, con una mediana de 0.219% en 1 h. Es poco para decidir la tendencia.",
+   "que_paso": "El mercado está pendiente del empleo de EE. UU.: el ADP primero y las nóminas del viernes después. El dato fuerte de empleo ya publicado (JOLTS 7,74 M frente a 7,44 M previsto) sostiene al dólar y las apuestas de subida de tasas.",
+   "coinciden": "Los medios coinciden en que el empleo fuerte favorece al dólar y frena al oro: Reuters, Bloomberg, FXStreet, CNBC y Yahoo Finance. También en que las nóminas son el dato que viene.",
+   "discrepan": "No coinciden en cómo reacciona el oro. CNBC y FXStreet hablan de caída. Traders Union dice que el oro «se recupera pese» al dato, y Reuters que «se afirma». La nota de Novo (recorte de empleo en Dinamarca) no tiene que ver con el resto.",
+   "efecto_posible": "Interpretación: si las nóminas confirman la fortaleza del empleo, el escenario de dólar fuerte gana peso (compra de USD/JPY). Si decepcionan, se pondría a prueba el rebote del oro en 4 h.",
    "medios": [
     "Traders Union",
+    "صحيفة مال",
     "FXStreet",
     "CNBC",
     "Yahoo Finance",
     "Reuters",
     "Bloomberg",
-    "Kitco",
-    "صحيفة مال"
+    "Kitco"
    ]
   },
   {
    "tema": "Oro y metales",
    "modo": "cruce",
-   "que_paso": "El oro se estabiliza sobre 3.600 tras la caída; el paquete lo da en 3658.4. El cobre sube porque mejora el apetito por riesgo tras un noviembre bajista. En las mineras hay fusiones: Gold Fields mejora la parte en efectivo de su oferta por Northern Star, que según Bloomberg piensa rechazarla. Endeavour sube 3% por un hallazgo de 2 millones de onzas en Senegal.",
-   "coinciden": "Yahoo, FXStreet y CNBC coinciden en que el precio se sostiene, pero las apuestas de subidas de la Fed limitan la subida.",
-   "discrepan": "investingLive ve un posible giro mayor y vuelve a poner 4.000 en el radar. Luke Gromen (Yahoo) lee el oro como aviso de una gran crisis financiera. La lectura dominante es de rebote limitado.",
-   "efecto_posible": "Interpretación: el rebote en 4h (tendencia 4h alcista) va contra la tendencia diaria bajista; la plata está en el mismo caso. El gatillo de compra del oro (3731.3) está a +1.99% del precio y tiene probabilidad baja.",
+   "que_paso": "El oro se estabiliza sobre 3.600 $ tras la caída por el dato de empleo. En las mineras hay movimiento corporativo: Gold Fields mejora su oferta por Northern Star y Endeavour hace un gran hallazgo en Senegal. El cobre sube con el mayor apetito de riesgo.",
+   "coinciden": "Los medios coinciden en que el oro está en pausa sobre 3.600 $ con el techo que pone la Fed: Yahoo Finance, FXStreet y CNBC.",
+   "discrepan": "Las lecturas de fondo son opuestas. investingLive ve un posible giro mayor que pone los 4.000 $ en el radar. Luke Gromen (Yahoo) ve el oro como aviso de crisis. Bloomberg señala que la caída del oro preocupa a los prestamistas en India.",
+   "efecto_posible": "Interpretación: el oro (3.658, −7,84 % en el mes) rebota en 4 h dentro de una tendencia diaria bajista. La plata (+2,95 % en el día) y el cobre (+2,75 %) acompañan, pero también con la tendencia diaria bajista.",
    "medios": [
     "Yahoo Finance",
     "WSJ",
@@ -79,10 +78,10 @@
   {
    "tema": "Energía",
    "modo": "cruce",
-   "que_paso": "El petróleo sube cerca de 1% por ataques a barcos en el estrecho de Ormuz. Fuerzas de la UE abordaron un petrolero de la flota en la sombra rusa en el mar Arábigo. Los inventarios de crudo de EE. UU. bajaron y los de productos subieron.",
-   "coinciden": "Reuters, WSJ e Investing.com atribuyen la subida a los ataques en Ormuz. AP dice que el crudo sigue fluyendo, pero que la situación es frágil.",
-   "discrepan": "WSJ e ING advierten que las expectativas de exceso de oferta pueden limitar la subida y empujar los precios a la baja en 2027. FXStreet, en cambio, ve el control en manos de los compradores mientras el WTI siga sobre 85.",
-   "efecto_posible": "Interpretación: favorece al Brent y al WTI en el corto plazo, siempre que siga el riesgo en Ormuz. El exceso de oferta es el freno de fondo. Un petróleo más caro presiona a importadores como India (rupia, según FXStreet).",
+   "que_paso": "El petróleo sube cerca de 1 % por los ataques a barcos en el estrecho de Ormuz. Los inventarios de crudo de EE. UU. bajaron y los de productos subieron.",
+   "coinciden": "Reuters, WSJ e Investing atribuyen la subida a los ataques en Ormuz. AP dice que el crudo sigue fluyendo, pero en una situación frágil.",
+   "discrepan": "Hay riesgo de oferta a corto plazo y exceso de oferta a medio plazo. WSJ dice que el exceso esperado puede limitar la subida. ING espera precios más bajos en 2027. FXStreet ve el control alcista del WTI sobre 85 $.",
+   "efecto_posible": "Interpretación: Brent (96,04) y WTI (87,52) tienen soporte por geopolítica. La subida depende de los titulares de Ormuz, no del fondo de oferta. Un petróleo más caro presiona a divisas importadoras como la rupia (FXStreet).",
    "medios": [
     "WSJ",
     "Bloomberg",
@@ -90,34 +89,34 @@
     "FXStreet",
     "AP News",
     "CNBC",
-    "Reuters"
+    "Investing.com Canada"
    ]
   },
   {
    "tema": "Geopolítica",
    "modo": "cruce",
-   "que_paso": "Hay dos focos. Uno es Ormuz: ataques a barcos y, según Irán, un petrolero se incendió al chocar con una mina; EE. UU. intenta mantener abierto el estrecho. El otro es Rusia: Rubio y EE. UU. advierten que la guerra en Ucrania puede extenderse a territorio de la OTAN, el IISS dice que a la OTAN le costaría defender Estonia, y la producción rusa de gasolina cayó 24% en noviembre por ataques con drones a refinerías.",
-   "coinciden": "Reuters, WSJ e Investing.com coinciden en el riesgo en Ormuz y su efecto en el petróleo. Bloomberg, Yahoo y Reuters coinciden en el tono de escalada con Rusia.",
-   "discrepan": "NYT pone el foco en que China sale beneficiada del esfuerzo de EE. UU. en Ormuz. Politico y CNBC muestran una pelea política en EE. UU. por los fondos para la guerra con Irán.",
-   "efecto_posible": "Interpretación: es riesgo de alza para el petróleo y un posible apoyo al oro como refugio, aunque hoy la Fed pesa más sobre el oro. El VIX (19.64) no muestra pánico.",
+   "que_paso": "Hay dos focos. En Ormuz siguen los ataques a barcos: Irán dice que un petrolero se incendió al chocar con una mina. En Europa, EE. UU. (Rubio) advierte de que la guerra en Ucrania puede extenderse a territorio de la OTAN. Además, la UE abordó un petrolero de la flota en la sombra rusa y Reuters informa de que la producción de gasolina rusa cayó 24 % por ataques con drones.",
+   "coinciden": "Reuters, Bloomberg, WSJ y NYT coinciden en que el riesgo en Ormuz afecta al petróleo. Bloomberg y Yahoo coinciden en el tono más alarmista sobre Rusia.",
+   "discrepan": "NYT añade otro ángulo: China se beneficia de que EE. UU. mantenga abierto Ormuz. En EE. UU., Politico y CNBC muestran disputa política sobre la financiación de la guerra con Irán.",
+   "efecto_posible": "Interpretación: sostiene la prima de riesgo del petróleo. El VIX está en 19,64 con tendencia diaria alcista, sin señal de pánico.",
    "medios": [
     "Bloomberg",
     "The New York Times",
     "WSJ",
     "Yahoo",
+    "Yahoo News Singapore",
     "Politico",
     "Reuters",
-    "Investing.com",
-    "Yahoo News Singapore"
+    "Investing.com"
    ]
   },
   {
    "tema": "China",
    "modo": "resumen",
-   "que_paso": "Las noticias de China van por varios frentes. Jensen Huang reconoció que chips de Nvidia fueron desviados a China, tras haberlo negado antes; hay audiencias en el Congreso. Kim Jong Un visitó Pekín y dijo que los lazos con China son su prioridad exterior. China restringe la exportación de robots humanoides y su tecnología. Las marcas chinas de autos podrían llegar al 25% del mercado británico en 2027. EE. UU. reiteró su apoyo a la democracia de Taiwán.",
+   "que_paso": "Bloomberg y CNBC informan de que Jensen Huang admitió que chips de Nvidia se desviaron a China, en contra de lo que había negado antes. Kim Jong Un dijo en Pekín que los lazos con China son su prioridad exterior. China restringe la exportación de robots humanoides y su tecnología. Las marcas chinas de coches podrían captar 25 % del mercado británico en 2027. EE. UU. pide que Taiwán pueda ejercer su democracia sin intimidación.",
    "coinciden": "",
    "discrepan": "",
-   "efecto_posible": "Interpretación: el caso Nvidia es un riesgo para el Nasdaq (USTEC) por el escrutinio regulatorio. Lo demás no tiene un efecto claro en el tablero.",
+   "efecto_posible": "Interpretación: el caso de los chips desviados es un riesgo puntual para Nvidia y el Nasdaq (USTEC 27.524), no un cambio macro.",
    "medios": [
     "CNBC",
     "The New York Times",
@@ -128,10 +127,10 @@
   {
    "tema": "Cripto",
    "modo": "resumen",
-   "que_paso": "El Bitcoin cayó bajo 60.000 dólares y la recuperación de diciembre se frenó por el temor a subidas de tasas. Las empresas que acumulan bitcoin enfrentan riesgos tras salir del índice MSCI. Trump Media tomó 450 millones de dólares prestados con bitcoin como garantía para pagar deudas. Glassnode ve cuatro señales de suelo, y James Lavish habla de un preludio a un ciclo alcista en 2028. También hay notas sobre la amenaza cuántica y la confianza en el sector.",
+   "que_paso": "El bitcoin cayó bajo 60.000 $ y la recuperación de diciembre se frenó por el temor a subidas de tasas (Yahoo Finance). Hay lecturas opuestas: Glassnode busca señales de suelo, James Lavish habla de un preludio alcista hacia 2028 y Gromen ve más caída. Otros temas: el riesgo cuántico (Coinbase, Fireblocks, VanEck), las empresas tesoreras de bitcoin tras su salida del MSCI y el préstamo de 450 M$ de Trump Media con bitcoin como garantía.",
    "coinciden": "",
    "discrepan": "",
-   "efecto_posible": "Interpretación: Bitcoin y Ethereum siguen pegados a las expectativas de tasas. Con el dólar fuerte y el mes en -19%, el rebote en 4h va contra la tendencia diaria.",
+   "efecto_posible": "Interpretación: el bitcoin (59.894) y el ethereum (1.677) siguen atados al dólar y a la Fed. Tienen la tendencia diaria bajista y la de 4 h alcista, sin las dos a favor.",
    "medios": [
     "Yahoo Finance",
     "FXStreet",
@@ -141,10 +140,10 @@
   {
    "tema": "Bolsa y empresas",
    "modo": "resumen",
-   "que_paso": "Según Yahoo Finance (10:10), los futuros de EE. UU. bajan por tres cosas: la muerte de Warren Buffett, que el titular presenta como 'reportada'; el escrutinio sobre Nvidia por los chips desviados a China; y el aumento del gasto en IA. Las acciones de ciberseguridad se benefician del aumento de ataques con IA. El resto son ventas de acciones de directivos en varias empresas y notas de inversión.",
+   "que_paso": "Según Yahoo Finance, los futuros de EE. UU. caían por la noticia de la muerte de Buffett, el escrutinio a Nvidia y el aumento del gasto en IA. Bloomberg critica los argumentos de Huang sobre la IA. El resto son ventas de acciones por directivos (Oklo, BNY, Guidewire, Charles River y otros) y notas de inversión sin efecto de mercado claro. Las ciberseguras se benefician de los ataques con IA.",
    "coinciden": "",
    "discrepan": "",
-   "efecto_posible": "Interpretación: el cierre diario sigue alcista (S&P 500 +0.81%, Nasdaq 100 +1.69%), pero los futuros de la mañana muestran cautela. Hay que confirmar lo de Buffett: es un titular 'reportado', no un hecho verificado en el paquete.",
+   "efecto_posible": "Interpretación: hay ruido de titulares, pero el precio no se rompe. El S&P 500 (7.404) y el Dow tienen las dos tendencias alcistas. El Nasdaq tiene la diaria bajista.",
    "medios": [
     "Investing.com India",
     "Investing.com Canada",
@@ -162,75 +161,91 @@
    "activo": "USD/JPY",
    "clave": "USDJPY",
    "horizonte": "corto",
-   "idea": "Seguir la tendencia alcista del dólar frente al yen, que tiene las dos tendencias a favor.",
-   "plan": "El precio (161.327) ya está sobre el gatillo de compra (cierre 4h sobre 160.896). Stop 159.877 (Supertrend 4h), objetivo 162.934 (2R). Probabilidad ALTA según el laboratorio. Si se entra tarde, el riesgo es mayor: conviene esperar un retroceso hacia el gatillo antes que perseguir.",
-   "a_favor": "Tendencia diaria y de 4h alcistas. Los datos de EE. UU. salieron fuertes (JOLTS, ISM) y siguen las apuestas de subidas de la Fed (Reuters, Yahoo). El Banco de Japón tiene presión para endurecer su mensaje, pero sin actuar todavía.",
-   "en_contra": "Yahoo Finance dice que el yen está 'en niveles de intervención': una intervención de Japón puede provocar una caída brusca. El precio está lejos del stop. El viernes salen las nóminas.",
-   "que_la_invalida": "Un cierre de 4h bajo 159.877 (stop), una intervención confirmada de Japón o unas nóminas débiles que tumben las apuestas de subida de la Fed."
-  },
-  {
-   "activo": "S&P 500",
-   "clave": "US500",
-   "horizonte": "corto",
-   "idea": "Compra de seguimiento en un índice con las dos tendencias a favor, sostenido por los flujos de opciones según cava.",
-   "plan": "Gatillo: cierre de 4h sobre 7412.44 (+0.11% del precio). Stop 7186.98 (Supertrend 4h), objetivo 7863.36 (2R). Probabilidad media: mejor como operación corta, por el costo del swap.",
-   "a_favor": "Tendencia diaria y de 4h alcistas; el precio está 0.61% sobre la media de 200 días. Cava sostiene que los flujos de opciones son alcistas hasta el vencimiento del 15-dic y ve un rebote corto (tesis en curso, a favor).",
-   "en_contra": "Los futuros bajaban esta mañana por la muerte reportada de Buffett, el caso Nvidia y el gasto en IA (Yahoo). El bono a 10 años está en 5.054% y sube. En el marcador, cava tiene 3 tesis cumplidas y 28 fallidas en US500, y él mismo espera un deterioro desde el 18-dic.",
-   "que_la_invalida": "Un cierre de 4h bajo 7186.98, o un repunte fuerte de rendimientos tras las nóminas del viernes."
+   "idea": "Compra a favor del dólar fuerte. Es la única señal de probabilidad alta del paquete.",
+   "plan": "Gatillo: cierre de 4 h sobre 160.896, ya superado (precio 161.327). Stop 159.877 (Supertrend 4 h). Objetivo 162.934. Desde el precio actual, el riesgo hasta el stop (~1,45) es similar al recorrido hasta el objetivo (~1,6), así que la relación es peor que 2R. Mejor entrar en un retroceso hacia el gatillo que perseguir.",
+   "a_favor": "Las tendencias diaria y de 4 h son alcistas. En el laboratorio ganó dentro y fuera de muestra. Los titulares refuerzan las apuestas de subida de la Fed y el dólar está cerca del máximo de 21 meses.",
+   "en_contra": "Yahoo Finance dice que el yen está en niveles de intervención. Reuters habla de presión sobre el Banco de Japón para subir tasas. Las nóminas del viernes pueden dar un tirón en cualquier sentido.",
+   "que_la_invalida": "Un cierre de 4 h bajo 159.877 o una intervención del Banco de Japón. También un dato de nóminas débil que lleve el precio bajo 159.135."
   },
   {
    "activo": "Oro",
    "clave": "XAUUSD",
    "horizonte": "corto",
-   "idea": "El rebote del oro puede ser solo una corrección dentro de una tendencia diaria bajista. Mejor esperar.",
-   "plan": "Esperar. La compra requiere un cierre de 4h sobre 3731.3 (+1.99%), con stop 3562.77 y objetivo 4068.36, y su probabilidad es baja. La venta (cierre de 4h bajo 3471.1) está lejos y también es de probabilidad baja. Sin entrada por ahora.",
-   "a_favor": "Al alza: tendencia de 4h alcista y +2.71% en 5 días. investingLive ve un posible giro hacia 4.000, y la tesis de cava de oro al alza está en curso a favor.",
-   "en_contra": "Tendencia diaria bajista; -16.78% frente a la media de 200 días. Las apuestas de subidas de la Fed y el dólar fuerte limitan la subida según casi todos los medios. Los analistas suman 28 tesis en contra.",
-   "que_la_invalida": "Para la idea de esperar: un cierre de 4h sobre 3731.3 junto con un giro de la tendencia diaria haría reconsiderar la compra."
+   "idea": "Esperar. El rebote en 4 h va contra una tendencia diaria bajista, con la Fed restrictiva de fondo.",
+   "plan": "No hay entrada. La compra exige un cierre de 4 h sobre 3731.3 (stop 3562.77, objetivo 4068.36) y tiene probabilidad baja. La venta exige un cierre de 4 h bajo 3471.1, está lejos (−5,12 %) y en el laboratorio las ventas pierden.",
+   "a_favor": "Para un rebote: se sostiene sobre 3.600 $, sube 2,71 % en cinco días y investingLive ve posible un giro hacia 4.000 $. La tesis de Cava «oro sube mediano» figura en curso a favor.",
+   "en_contra": "Está 16,78 % bajo su media de 200 días. Las apuestas de subida de la Fed frenan la subida (FXStreet) y el dólar está firme. En el marcador de analistas, el oro suma 28 tesis en contra.",
+   "que_la_invalida": "La espera deja de tener sentido si hay un cierre de 4 h sobre 3731.3 (compra, aunque de probabilidad baja) o un cambio a tendencia diaria alcista."
+  },
+  {
+   "activo": "S&P 500",
+   "clave": "US500",
+   "horizonte": "corto",
+   "idea": "Compra corta a favor de la tendencia, pese al ruido de titulares.",
+   "plan": "Gatillo: cierre de 4 h sobre 7412.44 (a +0,11 % del precio). Stop 7186.98 (Supertrend 4 h). Objetivo 7863.36. Probabilidad media. Mejor como operación corta: mantenerla semanas cuesta swap.",
+   "a_favor": "Las tendencias diaria y de 4 h son alcistas y el precio está sobre la media de 200 días. Cava ve flujos de opciones alcistas hasta el 15 de diciembre (en curso).",
+   "en_contra": "Yahoo Finance informó de futuros a la baja (Buffett, Nvidia, gasto en IA). El bono a 10 años cotiza en 5,05 y hay apuestas de subida de la Fed. El historial de Cava en el S&P 500 es malo: 3 cumplidas y 28 fallidas.",
+   "que_la_invalida": "Un cierre de 4 h bajo 7186.98. Un dato de inflación o de empleo que dispare los rendimientos."
   },
   {
    "activo": "Brent",
    "clave": "XBRUSD",
    "horizonte": "corto",
-   "idea": "El riesgo en Ormuz sostiene al Brent, pero el precio ya está lejos del gatillo.",
-   "plan": "Hay plan de compra con probabilidad media, pero el precio (96.04) está 3.6% sobre el gatillo (92.58) y lejos del stop (89.291). El objetivo 99.158 queda cerca y la relación riesgo/beneficio ya no sirve. Esperar un retroceso hacia el gatillo; no perseguir.",
-   "a_favor": "Tendencias diaria y de 4h alcistas. Hay ataques a barcos y una mina en Ormuz (Reuters, WSJ), y la producción rusa de gasolina cayó 24% (Reuters).",
-   "en_contra": "WSJ e ING advierten del exceso de oferta y de precios más bajos en 2027. El laboratorio dice que el resultado con swap del petróleo no es fiable.",
-   "que_la_invalida": "Un cierre de 4h bajo 89.291, o una calma confirmada en Ormuz."
+   "idea": "Tendencia alcista con apoyo de Ormuz, pero no conviene perseguirla.",
+   "plan": "Esperar. El gatillo de compra (cierre de 4 h sobre 92.58) quedó 3,6 % por debajo del precio (96.04). Con el stop en 89.291 y el objetivo en 99.158, entrar ahora arriesga más de lo que busca. Probabilidad media, y el resultado con swap del petróleo no es fiable.",
+   "a_favor": "Las tendencias diaria y de 4 h son alcistas. Hay ataques en Ormuz y una mina contra un petrolero. La gasolina rusa cayó 24 %.",
+   "en_contra": "WSJ e ING esperan exceso de oferta y precios más bajos en 2027. La subida depende de titulares geopolíticos.",
+   "que_la_invalida": "Un cierre de 4 h bajo 89.291 o una desescalada clara en Ormuz."
   },
   {
-   "activo": "DAX",
-   "clave": "DE40",
+   "activo": "Bitcoin",
+   "clave": "BTCUSD",
    "horizonte": "corto",
-   "idea": "Índice con las dos tendencias a favor y el gatillo ya superado.",
-   "plan": "El precio (25691.9) está sobre el gatillo de compra (25619.0), con stop 25058.4 (Supertrend 4h) y objetivo 26740.2 (2R). Probabilidad media: operación corta. Una entrada cerca del gatillo mejora el riesgo.",
-   "a_favor": "Tendencias diaria y de 4h alcistas, +4.01% en 5 días y 2.73% sobre la media de 200 días. El euro débil favorece a los exportadores (interpretación).",
-   "en_contra": "Suben los rendimientos de la eurozona (WSJ). Hay un tono de escalada entre Rusia y la OTAN, y los futuros de EE. UU. abrieron con cautela.",
-   "que_la_invalida": "Un cierre de 4h bajo 25058.4."
+   "idea": "Sin ventaja hoy. Está atrapado entre la Fed restrictiva y las señales de suelo.",
+   "plan": "Esperar. La compra exige un cierre de 4 h sobre 61425.1 (stop 57781.1, objetivo 68713.1) y tiene probabilidad baja. La venta bajo 57778.7 también es baja, porque en el laboratorio las ventas pierden.",
+   "a_favor": "Para un rebote: la tendencia de 4 h es alcista y Glassnode ve señales de suelo.",
+   "en_contra": "La tendencia diaria es bajista y cae 19 % en el mes. Las apuestas de subida de tasas frenan la recuperación (Yahoo Finance). En el marcador, el bitcoin suma 0 tesis cumplidas y 5 fallidas.",
+   "que_la_invalida": "Un cierre de 4 h sobre 61425.1 con giro de la tendencia diaria haría replantear la espera."
   }
  ],
  "agenda_accion": [
   {
-   "evento_id": 147312,
-   "lectura": "El IPC suizo salió en -0.3%, peor que la previsión de -0.2%. Es la primera baja en cuatro meses (Bloomberg), y FXStreet lo lee como más margen para que el SNB sea blando, con el franco cerca de mínimos de 20 meses. USD/CHF subió +0.22% desde el dato y ya está sobre el gatillo de compra (0.84819), con las dos tendencias alcistas. Pero la guía da probabilidad BAJA: en divisas esta compra no dio ventaja en el laboratorio. No hay entrada con ventaja medida; si alguien la toma, el stop es 0.839751 y el objetivo 0.865068."
+   "evento_id": 146913,
+   "lectura": "Nóminas de EE. UU., viernes 4 a las 13:30 UTC (previsión 92K, anterior 165K). Importan porque los titulares atan las apuestas de subida de la Fed al empleo fuerte, y el JOLTS ya superó lo previsto. Si salen mejor, la guía da compra de USD/JPY con probabilidad ALTA. El precio (161.327) ya está sobre el gatillo de 160.896: se puede mantener o sumar en un retroceso, con stop en 159.877. En el oro, ninguno de los dos escenarios tiene ventaja (probabilidad baja y la venta muy lejos), así que no hay entrada. Según F1, el oro reacciona «de libro» el 72 % de las veces a 15 minutos, con una mediana de 0,22 % en una hora: es filtro, no gatillo."
+  },
+  {
+   "evento_id": 146926,
+   "lectura": "Tasa de desempleo de EE. UU., viernes 4 a las 13:30 UTC (previsión 4,1 %, anterior 4,1 %). Sale junto a las nóminas y se lee con ellas. Si el desempleo es menor (mejor para el dólar), refuerza la compra de USD/JPY sobre 160.896 (probabilidad ALTA). Si sube, la guía da venta de USD/JPY bajo 159.135, pero es de probabilidad baja y va contra las dos tendencias: no entrar. En EUR/USD, la venta bajo 1.08542 está cerca, pero en el laboratorio las ventas pierden."
+  },
+  {
+   "evento_id": 146938,
+   "lectura": "Salarios por hora en EE. UU., viernes 4 a las 13:30 UTC (previsión 0,3 %, anterior 0,4 %). Pesa por el lado de la inflación: Yahoo Finance habla de «Trumpflation» y los rendimientos ya suben. Un dato caliente apoya al dólar y la compra de USD/JPY (probabilidad ALTA, gatillo 160.896 ya superado). Con un dato frío, la compra de oro sigue lejos (3731.3) y tiene probabilidad baja: no entrar por el dato."
+  },
+  {
+   "evento_id": 149202,
+   "lectura": "Empleo de Canadá, viernes 4 a las 13:30 UTC (previsión 19.2K, anterior −4.7K). Coincide con las nóminas de EE. UU., así que el lado del dólar puede dominar el movimiento (interpretación). USD/CAD (1.42493) tiene la tendencia diaria alcista y la de 4 h bajista: no hay dos tendencias a favor. Si el dato sale mejor, la venta bajo 1.4218 está cerca (−0,22 %) pero es de probabilidad baja. Si sale peor, la compra sobre 1.4292 también es baja. No hay opción de entrada clara."
+  },
+  {
+   "evento_id": 149203,
+   "lectura": "Desempleo de Canadá, viernes 4 a las 13:30 UTC (previsión 6,7 %, anterior 6,7 %). Se lee junto con el cambio de empleo, y no hay titulares que lo conecten con el precio. Los dos escenarios de USD/CAD tienen probabilidad baja: venta bajo 1.4218 (stop 1.43063) o compra sobre 1.4292 (stop 1.42374). Mejor no operar por el dato."
   }
  ],
- "analistas": "Todas las tesis son de cava. En el marcador, US500 acumula 64 tesis con solo 3 cumplidas y 28 fallidas: su acierto en bolsa es bajo. Hoy tiene a favor un rebote o lateral de la bolsa hasta el 15-16 de diciembre (flujos de opciones y CTA) y el oro al alza a medio plazo. Tiene en contra que el dólar esté formando techo: el DXY sigue alcista, en 104.71. También van en contra los bonos (precio) al alza y el ETF IBTA, porque los rendimientos siguen subiendo. Espera que la bolsa se deteriore desde el 18-dic, y muchas de sus tesis dependen de que la Fed suba y luego tenga que bajar (condicionales). Úsalas como contexto, no como señal.",
+ "analistas": "El único analista con tesis recientes es Cava, y su historial pide cautela. En el S&P 500 tiene 3 tesis cumplidas y 28 fallidas. En el oro, 2 cumplidas y 5 fallidas. En el bitcoin, 0 cumplidas y 5 fallidas. Solo en el bono a 10 años va 2 cumplidas y 0 fallidas. Hoy le dan la razón tres tesis: bolsa lateral hasta el 16 de diciembre, rebote de la bolsa a corto plazo y oro al alza a medio plazo. Le llevan la contraria otras tres: el dólar formando techo, el ETF IBTA al alza y los bonos al alza por un error de la Fed. Su escenario bajista para la bolsa empieza a contar el 18 de diciembre. Sus tesis sobre liquidez, la Fed o un corralito no se pueden verificar. Conviene usarlo como contexto, no como señal.",
  "vigilar": [
-  "USD/JPY: un cierre de 4h bajo 159.877 o cualquier noticia de intervención de Japón.",
-  "ADP de EE. UU. hoy (FXStreet) y nóminas, salarios y desempleo de EE. UU. el viernes 4-dic a las 13:30 UTC (ids 146913, 146938, 146926).",
-  "ISM de servicios de EE. UU. el 3-dic a las 15:00 UTC (previsión 54.6): la guía da compra de USD/JPY si sale mejor.",
-  "Oro: si cierra en 4h sobre 3731.3, o si pierde el soporte de 3.600 que citan los medios.",
-  "Bono a 10 años en 5.054%: el gatillo de 5.152 señalaría más presión para la bolsa y el oro.",
-  "Ormuz: nuevos ataques o minas, y su efecto en el Brent (96.04) y el WTI (87.52).",
-  "Confirmación de la noticia sobre Buffett y del escrutinio a Nvidia antes de la apertura de EE. UU.",
-  "EUR/USD cerca del gatillo de venta 1.08542 (venta de probabilidad baja), con Lagarde el 3-dic a las 09:00 UTC."
+  "ISM de servicios de EE. UU., hoy a las 15:00 UTC (previsión 54,6). Es de impacto medio, pero un dato fuerte refuerza el escenario de compra de USD/JPY.",
+  "USD/JPY: aguanta sobre 160.896 o pierde el stop de 159.877. Ojo a cualquier titular de intervención del Banco de Japón.",
+  "EUR/USD cerca de 1.08542 (venta de probabilidad baja: no vender solo porque la rompa).",
+  "Bono a 10 años en 5.054: un cierre de 4 h sobre 5.152 apretaría a la bolsa y al oro (interpretación).",
+  "Ormuz: nuevos ataques o una desescalada mueven el Brent (96.04) y el WTI (87.52).",
+  "S&P 500: cierre de 4 h sobre 7412.44 (gatillo de compra, probabilidad media) y la noticia sobre Buffett y Nvidia en la apertura.",
+  "Bitcoin entre 57778.7 y 61425.1. Mientras siga en ese rango, no hay señal.",
+  "Viernes a las 13:30 UTC: nóminas, desempleo y salarios de EE. UU., junto con el empleo de Canadá. Según F1, la reacción dura minutos; esperar el cierre de 4 h."
  ],
- "generado": "2026-12-02T13:10:03Z",
+ "generado": "2026-12-03T13:10:03Z",
  "modelo": "claude-opus-5-5 (Claude Code en el PC, plan Pro)",
- "paquete": "paquete_2026-12-02_13.md",
+ "paquete": "paquete_2026-12-03_13.md",
  "tokens": {
-  "entrada": 50456,
-  "salida": 9884
+  "entrada": 50594,
+  "salida": 11946
  }
 }
