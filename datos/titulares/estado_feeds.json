@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T10:41:28Z",
+ "actualizado": "2026-12-03T14:59:02Z",
  "feeds": {
   "bloomberg/markets": {
    "ok": true,
@@ -28,8 +28,8 @@
   },
   "bloomberg/opinion": {
    "ok": true,
-   "items": 17,
-   "nuevos": 17
+   "items": 16,
+   "nuevos": 16
   },
   "yahoo/oro": {
    "ok": true,
@@ -38,58 +38,58 @@
   },
   "yahoo/plata": {
    "ok": true,
-   "items": 20,
-   "nuevos": 17
+   "items": 19,
+   "nuevos": 15
   },
   "yahoo/sp500": {
    "ok": true,
-   "items": 18,
-   "nuevos": 18
+   "items": 20,
+   "nuevos": 20
   },
   "yahoo/nasdaq": {
    "ok": true,
-   "items": 19,
-   "nuevos": 14
+   "items": 18,
+   "nuevos": 13
   },
   "yahoo/bitcoin": {
    "ok": true,
-   "items": 20,
-   "nuevos": 18
+   "items": 19,
+   "nuevos": 15
   },
   "yahoo/dolar": {
    "ok": true,
-   "items": 8,
-   "nuevos": 6
+   "items": 12,
+   "nuevos": 11
   },
   "cnbc/economia": {
    "ok": true,
    "items": 30,
-   "nuevos": 6
+   "nuevos": 2
   },
   "cnbc/mercados": {
    "ok": true,
    "items": 30,
-   "nuevos": 3
+   "nuevos": 2
   },
   "cnbc/top": {
    "ok": true,
    "items": 30,
-   "nuevos": 26
+   "nuevos": 28
   },
   "wsj/mercados": {
    "ok": true,
    "items": 61,
-   "nuevos": 33
+   "nuevos": 38
   },
   "marketwatch/top": {
    "ok": true,
    "items": 10,
-   "nuevos": 9
+   "nuevos": 8
   },
   "ft/mercados": {
    "ok": true,
    "items": 25,
-   "nuevos": 25
+   "nuevos": 15
   },
   "investing/noticias": {
    "ok": true,
@@ -104,7 +104,7 @@
   "fed/comunicados": {
    "ok": true,
    "items": 20,
-   "nuevos": 1
+   "nuevos": 0
   },
   "fed/discursos": {
    "ok": true,
@@ -119,27 +119,27 @@
   "google/oro": {
    "ok": true,
    "items": 100,
-   "nuevos": 96
+   "nuevos": 83
   },
   "google/fed": {
    "ok": true,
-   "items": 100,
-   "nuevos": 97
+   "items": 57,
+   "nuevos": 51
   },
   "google/geopolitica": {
    "ok": true,
    "items": 100,
-   "nuevos": 99
+   "nuevos": 98
   },
   "google/investing": {
    "ok": true,
    "items": 100,
-   "nuevos": 95
+   "nuevos": 99
   },
   "google/fxstreet": {
    "ok": true,
    "items": 100,
-   "nuevos": 96
+   "nuevos": 99
   }
  }
 }
