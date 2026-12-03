@@ -1,0 +1,73 @@
+{
+ "resumen": "Pablo Gil repasa la trayectoria de Warren Buffett a partir de sus aciertos y errores: la compra de la textil Berkshire Hathaway por despecho, el acierto de See's Candies (poder de marca y poco capital necesario), el error de Dexter Shoe pagado con acciones de Berkshire (que llegaron a valer unos 5.700 millones) y la paciencia con Coca-Cola (dividendos de 75 millones en 1994 frente a 704 millones en 2022). Usa el mal año 1999 de Berkshire frente al S&P 500 para explicar cómo decidir si mantener una inversión en pérdidas: preguntarse si sigue siendo cierto lo que se creía al invertir y si se compraría hoy a ese precio. Explica que el tamaño de Berkshire reduce su ventaja frente al índice y describe la gran reserva de liquidez del grupo (397.400 millones en marzo de 2026 y 377.400 millones en septiembre; casi el 29 % de los activos). Concluye que la acumulación de liquidez de Buffett en plena euforia invita a preguntarse qué riesgo veía y a no pagar precios que dan por hecho que todo saldrá perfecto. No hay patrocinio externo, pero promociona sus newsletters gratuitas (The Trader y Dinero Claro) y aclara que no da recomendaciones de inversión.",
+ "temas": [
+  "Warren Buffett",
+  "Berkshire Hathaway",
+  "See's Candies",
+  "Dexter Shoe",
+  "Coca-Cola",
+  "liquidez de Berkshire",
+  "psicología del inversor",
+  "inversión en valor"
+ ],
+ "tesis": [
+  {
+   "tipo": "diagnostico",
+   "activo": "Berkshire Hathaway (liquidez)",
+   "simbolo": "BRK-B",
+   "direccion": "",
+   "horizonte": "",
+   "nivel": null,
+   "magnitud_pct": null,
+   "fecha_desde": "",
+   "fecha_limite": "",
+   "condicion": "",
+   "activa_desde_ya": true,
+   "cita": "A finales de 2021, por cada $100 de activos, unos 15 estaban en efectivo letras del tesoro. Mientras que en septiembre de 2026 eran casi 29 después de haber llegado a un tope de 32 en marzo.",
+   "minuto": "19:01",
+   "conviccion": "alta"
+  },
+  {
+   "tipo": "diagnostico",
+   "activo": "bolsa de EE. UU. (valoraciones en euforia)",
+   "simbolo": "US500",
+   "direccion": "",
+   "horizonte": "",
+   "nivel": null,
+   "magnitud_pct": null,
+   "fecha_desde": "",
+   "fecha_limite": "",
+   "condicion": "",
+   "activa_desde_ya": true,
+   "cita": "Creo que como mínimo merece la pena preguntarse qué riesgo estaba viendo él que los demás quizá estaban pasando por alto. Porque en plena euforia es muy fácil calcular cuánto podría ganar si compras y la bolsa sigue subiendo.",
+   "minuto": "19:30",
+   "conviccion": "baja"
+  },
+  {
+   "tipo": "recomendacion",
+   "activo": "inversiones en pérdidas (en general)",
+   "simbolo": "",
+   "direccion": "",
+   "horizonte": "",
+   "nivel": null,
+   "magnitud_pct": null,
+   "fecha_desde": "",
+   "fecha_limite": "",
+   "condicion": "",
+   "activa_desde_ya": true,
+   "cita": "¿Por qué pusimos el dinero aquí? Sigue siendo verdad lo que creíamos entonces. La próxima vez que abras tu puente y veas una pérdida, quizá esas dos preguntas te ayuden más",
+   "minuto": "21:08",
+   "conviccion": "media"
+  }
+ ],
+ "video_id": "DTnAPCHhSME",
+ "origen": "claude-code automático (claude-opus-5-5, plan Pro)",
+ "fecha_extraccion": "2026-12-03",
+ "comprobacion_citas": {
+  "tesis": 3,
+  "fragmentos_no_literales": []
+ },
+ "titulo": "Warren Buffett: sus grandes aciertos y errores",
+ "canal": "Pablo Gil Trader",
+ "fecha": "2026-12-02"
+}
